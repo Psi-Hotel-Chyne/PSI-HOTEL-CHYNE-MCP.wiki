@@ -1,0 +1,1 @@
+These pages are generated from the [repository](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-PUBLIC). Report a mistake through [issues](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-PUBLIC/issues).

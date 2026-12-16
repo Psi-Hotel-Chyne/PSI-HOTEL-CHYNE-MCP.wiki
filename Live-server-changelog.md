@@ -1,0 +1,50 @@
+
+Changes of the hotel's live MCP server at `https://psihotelchyne.cz/mcp` that an MCP client or an AI assistant can notice. The example server and the documentation in this repository have their own versions in [CHANGELOG.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-PUBLIC/blob/main/CHANGELOG.md).
+
+The live server shares its version number with the hotel's website, so numbers missing here are releases without a notable change of the MCP server. The running version is in `serverInfo.version` of the `initialize` answer. Prices and availability change without a new version. Dates are in Czech time.
+
+## 2.11.0 (2026-12-16)
+
+- `get_price_quote`: the deposit follows the hotel's new rule, stated in `deposit.rule`. `deposit.dueDays` is the number of days that would really be left to pay, so it can be shorter for a near arrival. The descriptions of `deposit` and `depositCzk` in `tools/list` still describe the previous rule; follow `deposit.rule`.
+- `get_price_quote`: when a `heat` answer is `no`, the text can add that a heat which ended shortly before the stay is not counted in the price.
+- `get_hotel_info`: the text names the surcharge for a puppy and the days after a heat that are still charged.
+- The tools have no field for a puppy or for a heat that has ended. Put such facts into `message` of `send_inquiry`.
+
+## 2.9.0 (2026-12-15)
+
+- A refused tool call returns only the text and `isError: true`, without `structuredContent`. Clients that check `structuredContent` against the output schema no longer report error `-32602` instead of the reason.
+- A refused `send_inquiry` names every full day and every taken hour in its text.
+
+## 2.8.0 (2026-12-12)
+
+- `check_availability`: the description explains that a day missing from `fullDays` has room, but other rules can still rule it out.
+- `send_inquiry`: the field descriptions say which answers about the dog each service requires, and that omitting `newsletterOptOut` keeps the person's earlier choice.
+- `get_price_quote`: more exact descriptions of `depositCzk` and `depositCzkMax`.
+
+## 2.7.10 (2026-12-12)
+
+- Every tool carries its title in `annotations.title`.
+- `send_inquiry` has `destructiveHint: true`, because a repeated inquiry is merged into the existing one and `newsletterOptOut` can change an earlier choice.
+
+## 2.7.9 (2026-12-12)
+
+- `send_inquiry`: descriptions for the fields of the person and the dog, with the weight limits of the dog sizes.
+
+## 2.7.7 (2026-12-11)
+
+- `get_price_quote` returns the deposit: `deposit` with its rule, and `depositCzk` and `depositCzkMax` for each room.
+
+## 2.7.5 (2026-12-11)
+
+- `get_price_quote`: new `heatSuppliesCzkMax` for panties and pads, `why` with the reason in words for each item of `notOffered`, and `ask` with the question to put to the person for each item of `missing`.
+- The texts explain that heat means a female dog in season.
+
+## 2.7.1 (2026-12-11)
+
+- `check_availability` returns `notOffered`, the rooms or the service the hotel does not sell for the given dates and dogs, and accepts the answer whether a dog is aggressive to other dogs.
+- `get_price_quote`: `czkMax` counts an unanswered size or heat answer at its most expensive value; new `sizeCzkMax`.
+- `get_hotel_info` returns the size surcharges and the prices of panties and pads for a female dog in heat.
+
+## 2.6.10 (2026-12-11)
+
+- First public version: `get_hotel_info`, `check_availability`, `get_price_quote` and `send_inquiry` over Streamable HTTP, without authentication. JSON-RPC batches are refused with status 400.
