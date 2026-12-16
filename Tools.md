@@ -57,7 +57,7 @@ This tool accepts an empty object.
 | `dogsCovered` | number | How many dogs of one household the price covers. |
 | `walksPerDay` | number | |
 | `dailyPhoto` | boolean | |
-| `allInclusive` | boolean | True when the price covers every surcharge. |
+| `allInclusive` | boolean | True when the room includes all surcharges. Extra walks beyond walksPerDay are still billed separately. |
 | `wholeHouse` | boolean | True when the booking takes the whole house for its days. |
 | `soldInSeason` | boolean | |
 
@@ -132,7 +132,7 @@ Annotations are `readOnlyHint: true`, `destructiveHint: false`, and `openWorldHi
 
 **Get an indicative price quote**
 
-Gives an indicative price per room (a range from czk to czkMax) for dates, a number of dogs and, when known, the size, heat answer and aggression-to-dogs answer of each dog, together with the availability of the same dates. Ask the person for sizes and heat answers; the missing list says what is still unanswered. The price is indicative and the hotel confirms the final price. Read only; nothing is reserved. Heat means a female dog in season (oestrus, Czech: hárání), never the weather.
+Gives an indicative price per offered room or for a service without rooms (a range from czk to czkMax) for dates, a number of dogs and, when known, the size, heat answer and aggression-to-dogs answer of each dog, together with the availability of the same dates. Ask the person for sizes and heat answers; the missing list says what is still unanswered. The price is indicative and the hotel confirms the final price. Read only; nothing is reserved. Heat means a female dog in season (oestrus, Czech: hárání), never the weather.
 
 Annotations are `readOnlyHint: true`, `destructiveHint: false`, and `openWorldHint: false`.
 
@@ -162,7 +162,7 @@ Annotations are `readOnlyHint: true`, `destructiveHint: false`, and `openWorldHi
 | `quotes` | array of objects | Indicative prices for offered rooms or the service. |
 | `notOffered` | array of objects | Rooms, or the whole service, that the hotel does not sell for these dates, this number of dogs or a dog aggressive to other dogs, each with the reason; term names the term of a terms question. Each item carries why, the reason in words; reason is its code. |
 | `missing` | array of objects | Dogs whose size or heat answer was not given. Their unanswered answers count as the cheapest in czk and as the most expensive in czkMax; ask the person and ask again for a firmer range. Each item carries ask, the question to put to the person. |
-| `deposit` | object or null | Present when the stay arrives more than one calendar month after today and at least one room is priced, so the hotel would ask for a deposit; rule says how the deposit changes cancellation. Null when no deposit is asked. |
+| `deposit` | object or null | Deposit for a stay if confirmed today. If at least one room has a price, null means no deposit is due today. If no room has a price, null tells you nothing about the deposit. Follow deposit.rule and the [current terms](https://psihotelchyne.cz/podminky-pobytu). |
 | `availability` | object | Availability for the same dates. |
 | `inquiry` | string or null | Prefilled inquiry form link, or null if unavailable. |
 
@@ -171,8 +171,8 @@ Annotations are `readOnlyHint: true`, `destructiveHint: false`, and `openWorldHi
 | Field | Type | Meaning |
 | --- | --- | --- |
 | `variant` | string (`classic`, `premium`, `suite`, `vip`) or null | Room key, or null for a service without rooms. |
-| `depositCzk` | number or null | Lowest deposit in CZK for this room if the hotel confirmed the booking today: 30 % of czk, rounded to whole CZK (an unanswered size or heat answer counts as the cheapest one). Null when no deposit is asked. The day the hotel really confirms decides whether a deposit is asked; see deposit.rule. |
-| `depositCzkMax` | number or null | Highest deposit in CZK for this room if the hotel confirmed the booking today: 30 % of the lowest price of the same estimate with every unanswered size or heat answer at its most expensive value, rounded to whole CZK; it is not 30 % of czkMax. Equal to depositCzk when no answer is missing; null when no deposit is asked. The hotel takes the deposit from the answers the customer gives. |
+| `depositCzk` | number or null | Lowest indicative deposit in CZK for this room if confirmed today. Use the returned amount and deposit.rule. Null when no deposit is requested. |
+| `depositCzkMax` | number or null | Highest indicative deposit in CZK for this room if confirmed today. Use the returned amount. Do not calculate it from czkMax. Null when no deposit is requested. |
 | `czk` | number | Lowest indicative price of the whole stay in CZK. An unanswered size or heat answer counts as the cheapest one. The price is a range from czk to czkMax; the hotel confirms the final price. |
 | `czkMax` | number | Highest indicative price of the whole stay in CZK. An unanswered size or heat answer counts as the most expensive one. Equal to czk when range is false. |
 | `range` | boolean | Whether the maximum exceeds the minimum price. |
@@ -207,7 +207,7 @@ Annotations are `readOnlyHint: true`, `destructiveHint: false`, and `openWorldHi
 | Field | Type | Meaning |
 | --- | --- | --- |
 | `percent` | number | Deposit percentage. |
-| `dueDays` | number | Days to pay after the deposit request. |
+| `dueDays` | number | Actual number of days left to pay after the request. The payment period can be shorter when arrival is near. |
 | `rule` | string | Deposit and cancellation rules. |
 
 ### Fields in `availability`
