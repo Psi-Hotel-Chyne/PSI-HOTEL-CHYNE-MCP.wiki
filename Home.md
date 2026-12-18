@@ -17,7 +17,7 @@ Psí hotel Chýně is a dog hotel in Chýně near Prague, Czech Republic. Its pu
 | `get_price_quote` | Gives an indicative price or price range for dates and dogs, per offered room or for a service without rooms, with the availability of the same dates. |
 | `send_inquiry` | Sends a non-binding inquiry to the hotel for the person you act for. |
 
-**Do not call `send_inquiry` to test. It sends a real inquiry to the hotel.** To try it, use the [example server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-PUBLIC/tree/main/example-server), which only simulates the sending.
+**Do not call `send_inquiry` to test. It sends a real inquiry to the hotel.** To try it, use the [example server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server), which only simulates the sending.
 
 Before a real inquiry, show the person a summary and get a clear yes. The [guide for AI agents](Guide-for-AI-agents) describes the whole conversation.
 
@@ -28,5 +28,5 @@ An inquiry contains personal data, and how the hotel handles it is described in 
 - [Guide for AI agents](Guide-for-AI-agents)
 - [Tool parameters and responses](Tools)
 - [Changes of the live server by version](Live-server-changelog)
-- [README, example server and licence on GitHub](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-PUBLIC)
+- [README, example server and licence on GitHub](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP)
 - [Česky](%C3%9Avod)

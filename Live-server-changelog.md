@@ -1,5 +1,5 @@
 
-Changes of the hotel's live MCP server at `https://psihotelchyne.cz/mcp` that an MCP client or an AI assistant can notice. The example server and the documentation in this repository have their own versions in [CHANGELOG.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-PUBLIC/blob/main/CHANGELOG.md).
+Changes of the hotel's live MCP server at `https://psihotelchyne.cz/mcp` that an MCP client or an AI assistant can notice. The example server and the documentation in this repository have their own versions in [CHANGELOG.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CHANGELOG.md).
 
 The live server shares its version number with the hotel's website, so numbers missing here are releases without a notable change of the MCP server. The running version is in `serverInfo.version` of the `initialize` answer. Prices and availability change without a new version. Dates are in Czech time.
 
