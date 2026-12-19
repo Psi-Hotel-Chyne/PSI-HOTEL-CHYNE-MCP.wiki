@@ -3,6 +3,19 @@ Changes of the hotel's live MCP server at `https://psihotelchyne.cz/mcp` that an
 
 The live server shares its version number with the hotel's website, so numbers missing here are releases without a notable change of the MCP server. The running version is in `serverInfo.version` of the `initialize` answer. Prices and availability change without a new version. Dates are in Czech time.
 
+## 2.13.0 (2026-12-19)
+
+- The new read-only tool `prepare_inquiry_form` returns an `inquiry` link and the paths of `omitted` fields. The person can finish the form without giving the assistant their contact details.
+- Assistants must ask for consent before requesting contact details. Without clear consent, they give the person the form link. Sending through `send_inquiry` still requires separate approval of the inquiry summary. Its schema is unchanged.
+- Form links can carry dog details, handover times, additional stays and a promo code. The form ignores contact details in the URL. Existing links still work.
+- `check_availability`, `get_price_quote` and `prepare_inquiry_form` refuse unknown keys by name without returning their values. The availability and quote REST endpoints return HTTP 400 with `unknown_parameter` and the parameter name.
+
+## 2.12.0 (2026-12-18)
+
+- `/mcp` also serves MCP protocol revision 2026-07-28 beside the revisions it served before (2025-11-25, 2025-06-18, 2025-03-26, 2024-11-05 and 2024-10-07). A client that asks for 2026-07-28 is no longer refused with 400 and needs no fallback to the older `initialize`; an older client gets the same answers as before.
+- On 2026-07-28 the server offers the same four tools with the same schemas, the same server info and the same instructions. The tool entries carry no `execution`, and every `tools/call` result adds `resultType: "complete"`.
+- `subscriptions/listen` is answered with 404 and `-32601 Method not found`: the tools never change while the server runs, so there is nothing to subscribe to.
+
 ## 2.11.0 (2026-12-16)
 
 - `get_price_quote`: the deposit follows the hotel's new rule, stated in `deposit.rule`. `deposit.dueDays` is the number of days that would really be left to pay, so it can be shorter for a near arrival. The descriptions of `deposit` and `depositCzk` in `tools/list` still describe the previous rule; follow `deposit.rule`.

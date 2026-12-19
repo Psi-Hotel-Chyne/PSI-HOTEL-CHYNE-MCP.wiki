@@ -1,6 +1,10 @@
 
 The meaning columns reproduce descriptions from the schemas where provided.
 
+`check_availability`, `get_price_quote` and `prepare_inquiry_form` refuse unknown parameters by name without returning their values. Keep personal details out of these tools and all links.
+
+Before requesting a name, phone number or e-mail address, ask for consent to use them for this inquiry. Without a clear yes, give the person the link from `prepare_inquiry_form` so they can enter their own contact details. With consent, ask for approval of the completed summary separately before calling `send_inquiry`. The server cannot check whether consent was requested. `confirmedByUser` only signals approval of the inquiry.
+
 ## `get_hotel_info`
 
 **Hotel information**
@@ -218,6 +222,54 @@ Annotations are `readOnlyHint: true`, `destructiveHint: false`, and `openWorldHi
 | `occupancy` | string (`low`, `medium`, `high`) or null | Approximate occupancy level, or null when unavailable. |
 | `takenHours` | array of strings | Taken meeting start hours, HH:MM. |
 | `notOffered` | array of objects | Rooms, or the whole service, that the hotel does not sell for these dates, this number of dogs or a dog aggressive to other dogs, each with the reason; term names the term of a terms question. |
+
+## `prepare_inquiry_form`
+
+**Prepare an inquiry form**
+
+Builds a link to the hotel form from stay details only. Never include the person's contact details. Give the person the returned link unchanged and point out any omitted fields. They add their contact details and submit the form themselves. Read only. Nothing is sent or reserved.
+
+Annotations are `readOnlyHint: true`, `destructiveHint: false`, and `openWorldHint: false`.
+
+Use this tool if the person wants to submit the inquiry themselves or has not clearly agreed to share contact details. Ask one question at a time and offer the available choices. Skip anything already answered. Only ask about times, additional stays and a promo code if requested.
+
+The link contains the supplied dog details and promo code in its URL. Keep it private. The person can add further dates, neutering and the end date of a season directly in the form. These fields are outside the tool's input schema. The form checks availability when opened. The hotel checks the promotion when the inquiry is sent.
+
+### Parameters
+
+| Parameter | Type | Required | Allowed values | Meaning |
+| --- | --- | --- | --- | --- |
+| `service` | string | No | `stay`, `daycare`, `meeting` | Omitted means a stay, for which variant is required. |
+| `from` | string | Yes | Up to 4000 characters | First day, YYYY-MM-DD. |
+| `to` | string | No | Up to 4000 characters | Last day, YYYY-MM-DD. Omitted for a single day. |
+| `variant` | string | No | `classic`, `premium`, `suite`, `vip` | Required room key for a stay; choose vip when any dog is aggressive to other dogs for 1 to 2 dogs. Omit for other services. |
+| `dogCount` | integer or string | Yes | Any integer or the string `more`. | Integer from 0 to 4, subject to the service rules; 0 is for a meeting. "more" means more than 2 dogs. Above 2, dog records are ignored and details are settled with the hotel by phone. |
+| `dogs` | array of objects | Yes | Up to 4 items | Dog records in order, from zero to 4. Records are read only for 1 to 2 dogs; above 2, including "more", they are ignored and details are settled with the hotel by phone. |
+| `arrivalTime` | string | No | Up to 4000 characters | Drop-off as a whole hour from 08:00 to 20:00, or empty if agreed later. Required for daycare; for a meeting use a start hour from 10:00 to 18:00. |
+| `departureTime` | string | No | Up to 4000 characters | Pick-up as a whole hour from 08:00 to 20:00, or empty if agreed later. Required for daycare and strictly after arrival; for a meeting leave empty. |
+| `language` | string | No | `cs`, `en`, `de`, `es`, `fr`, `it`, `pl`, `sk`, `ru`, `uk`, `zh` | Language of the inquiry; defaults to the site's default language. |
+| `promoCode` | string | No | Up to 80 characters | Optional promotion code supplied by the person. |
+
+### Fields in each `dogs[]` item
+
+| Parameter | Type | Required | Allowed values | Meaning |
+| --- | --- | --- | --- | --- |
+| `name` | string | Yes | Up to 60 characters | Dog's name. |
+| `breed` | string | Yes | Up to 80 characters | Dog's breed as reported by the person. |
+| `size` | string | No | `small`, `medium`, `large`, `giant` | Size by weight, not breed: small: up to 10 kg inclusive; medium: over 10 kg and up to 20 kg inclusive; large: over 20 kg and up to 30 kg inclusive; giant: over 30 kg. Required for a stay with 1 to 2 dogs unless the breed sets the size; a crossbreed or a breed whose standard spans a size limit does not, so when in doubt ask for the weight and send the size. A size below the breed's standard counts as missing. Not required for daycare or a meeting. |
+| `sex` | string | No | `male`, `female` | Dog's sex. A male is treated as heat: male for pricing. |
+| `heat` | string | No | `now`, `soon`, `no`, `male`, `unknown` | Female's season: now means in heat now, soon means possibly during the stay, no means not in heat, male means a male dog, unknown means the person does not know. |
+| `bite` | string | No | `no`, `yes` | Has the dog ever been aggressive to other dogs? Required for a stay and for daycare with 1 to 2 dogs; optional for a meeting. For 1 to 2 dogs, yes makes a stay VIP only. Above 2 dogs this answer is ignored; discuss details with the hotel by phone. |
+| `biteDog` | string | No | `no`, `yes` | Has the dog ever bitten another person's dog? Asked only after bite is yes; then required for a stay and for daycare with 1 to 2 dogs. |
+
+### Output
+
+| Field | Type | Meaning |
+| --- | --- | --- |
+| `inquiry` | string | Link to the hotel form with the accepted stay details. Nothing has been sent. |
+| `omitted` | array of strings | Paths of supplied fields the form link could not carry. Check these in the form. |
+
+For example, the link has no language parameter. If you supply `language`, it appears in `omitted`. Dog paths use zero-based indices, such as `dogs[0].biteDog`.
 
 ## `send_inquiry`
 
