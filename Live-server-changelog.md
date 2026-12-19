@@ -3,6 +3,12 @@ Changes of the hotel's live MCP server at `https://psihotelchyne.cz/mcp` that an
 
 The live server shares its version number with the hotel's website, so numbers missing here are releases without a notable change of the MCP server. The running version is in `serverInfo.version` of the `initialize` answer. Prices and availability change without a new version. Dates are in Czech time.
 
+## 2.13.1 (2026-12-19)
+
+- `prepare_inquiry_form` leaves a dog name or breed that looks like a phone number or an e-mail address (it contains `@` or at least six digits) out of the `inquiry` link and names its path in `omitted`, so such a value never travels in the link.
+- The upper end of a `get_price_quote` range also considers the surcharge for a puppy up to 12 months when the heat answer is not given, `no` or `male`; the answer text names an intact male dog or a puppy.
+- For the meeting service, `fullDays` of `check_availability`, of the `availability` part of `get_price_quote` and of the REST availability endpoint also lists the asked days the meeting rules refuse: Sundays and days sooner than the earliest meeting date. The tool schemas are unchanged.
+
 ## 2.13.0 (2026-12-19)
 
 - The new read-only tool `prepare_inquiry_form` returns an `inquiry` link and the paths of `omitted` fields. The person can finish the form without giving the assistant their contact details.
