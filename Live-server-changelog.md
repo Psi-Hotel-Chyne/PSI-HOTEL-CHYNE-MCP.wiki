@@ -3,6 +3,11 @@ Changes of the hotel's live MCP server at `https://psihotelchyne.cz/mcp` that an
 
 The live server shares its version number with the hotel's website, so numbers missing here are releases without a notable change of the MCP server. The running version is in `serverInfo.version` of the `initialize` answer. Prices and availability change without a new version. Dates are in Czech time.
 
+## 2.13.2 (2026-12-19)
+
+- `prepare_inquiry_form` also leaves a promotion code that looks like a phone number or an e-mail address (it contains `@` or at least six digits) out of the `inquiry` link and names `promoCode` in `omitted`.
+- The check of the dog name, the breed and the promotion code also counts fullwidth characters and digits of any script, so `+４２０ １２３ ４５６ ７８９` or `jana＠example.com` stays out of the link too. The tool schemas are unchanged.
+
 ## 2.13.1 (2026-12-19)
 
 - `prepare_inquiry_form` leaves a dog name or breed that looks like a phone number or an e-mail address (it contains `@` or at least six digits) out of the `inquiry` link and names its path in `omitted`, so such a value never travels in the link.
