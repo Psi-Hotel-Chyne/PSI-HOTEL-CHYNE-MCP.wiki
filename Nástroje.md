@@ -1,4 +1,10 @@
+# Nástroje MCP
+
 [English](Tools) · **Česky** · [Slovenčina](SK-N%C3%A1stroje) · [Polski](PL-Narz%C4%99dzia) · [Deutsch](DE-Werkzeuge) · [Українська](UK-%D0%86%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8)
+
+[Úvod](%C3%9Avod) · [Připojení a příklady](P%C5%99ipojen%C3%AD-a-p%C5%99%C3%ADklady) · [Průvodce pro agenty AI](Pr%C5%AFvodce-pro-agenty-AI) · **Nástroje** · [Změny živého serveru](Zm%C4%9Bny-%C5%BEiv%C3%A9ho-serveru) · [Historie vydání](Historie-vyd%C3%A1n%C3%AD) · [Bezpečnost](Bezpe%C4%8Dnost)
+
+
 
 Sloupce Význam přebírají popisy ze schémat tam, kde jsou uvedeny.
 

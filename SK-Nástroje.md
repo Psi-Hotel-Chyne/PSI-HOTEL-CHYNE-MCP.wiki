@@ -1,4 +1,10 @@
+# Nástroje MCP
+
 [English](Tools) · [Česky](N%C3%A1stroje) · **Slovenčina** · [Polski](PL-Narz%C4%99dzia) · [Deutsch](DE-Werkzeuge) · [Українська](UK-%D0%86%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8)
+
+[Úvod](SK-%C3%9Avod) · [Pripojenie a príklady](SK-Pripojenie-a-pr%C3%ADklady) · [Príručka pre agentov AI](SK-Pr%C3%ADru%C4%8Dka-pre-agentov-AI) · **Nástroje** · [Zmeny živého servera](SK-Zmeny-servera) · [História vydaní](SK-Hist%C3%B3ria-vydan%C3%AD) · [Bezpečnosť](SK-Bezpe%C4%8Dnos%C5%A5)
+
+
 
 Stĺpce s významom preberajú opisy zo schém, ak sú uvedené.
 

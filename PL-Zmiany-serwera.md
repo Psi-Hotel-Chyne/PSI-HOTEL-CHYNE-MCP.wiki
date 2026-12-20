@@ -1,4 +1,10 @@
+# Dziennik zmian działającego serwera
+
 [English](Live-server-changelog) · [Česky](Zm%C4%9Bny-%C5%BEiv%C3%A9ho-serveru) · [Slovenčina](SK-Zmeny-servera) · **Polski** · [Deutsch](DE-Server%C3%A4nderungen) · [Українська](UK-%D0%97%D0%BC%D1%96%D0%BD%D0%B8-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B0)
+
+[Strona główna](PL-Strona-g%C5%82%C3%B3wna) · [Połączenie i przykłady](PL-Po%C5%82%C4%85czenie-i-przyk%C5%82ady) · [Poradnik dla agentów AI](PL-Poradnik-dla-agent%C3%B3w-AI) · [Narzędzia](PL-Narz%C4%99dzia) · **Zmiany serwera produkcyjnego** · [Historia wydań](PL-Historia-wyda%C5%84) · [Bezpieczeństwo](PL-Bezpiecze%C5%84stwo)
+
+
 
 Zmiany w działającym serwerze MCP hotelu pod adresem `https://psihotelchyne.cz/mcp`, które może zauważyć klient MCP lub asystent AI. Od wersji 2.13.2 serwer przykładowy i dokumentacja stosują wersję z MCP Registry. Informacje o wydaniach znajdują się w [CHANGELOG.pl.md](PL-Historia-wyda%C5%84).
 

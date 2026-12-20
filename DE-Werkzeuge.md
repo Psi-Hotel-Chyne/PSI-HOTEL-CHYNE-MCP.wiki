@@ -1,4 +1,10 @@
+# MCP-Werkzeuge
+
 [English](Tools) · [Česky](N%C3%A1stroje) · [Slovenčina](SK-N%C3%A1stroje) · [Polski](PL-Narz%C4%99dzia) · **Deutsch** · [Українська](UK-%D0%86%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8)
+
+[Startseite](DE-Startseite) · [Verbindung und Beispiele](DE-Verbindung-und-Beispiele) · [Leitfaden für KI-Agenten](DE-Leitfaden-f%C3%BCr-KI-Agenten) · **Werkzeuge** · [Änderungen am Live-Server](DE-Server%C3%A4nderungen) · [Versionshistorie](DE-Versionshistorie) · [Sicherheit](DE-Sicherheit)
+
+
 
 Die Spalten Bedeutung geben die Beschreibungen aus den Schemas wieder, soweit vorhanden.
 

@@ -1,4 +1,10 @@
+# Zoznam zmien
+
 [English](Release-changelog) · [Česky](Historie-vyd%C3%A1n%C3%AD) · **Slovenčina** · [Polski](PL-Historia-wyda%C5%84) · [Deutsch](DE-Versionshistorie) · [Українська](UK-%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F-%D0%B2%D0%B8%D0%BF%D1%83%D1%81%D0%BA%D1%96%D0%B2)
+
+[Úvod](SK-%C3%9Avod) · [Pripojenie a príklady](SK-Pripojenie-a-pr%C3%ADklady) · [Príručka pre agentov AI](SK-Pr%C3%ADru%C4%8Dka-pre-agentov-AI) · [Nástroje](SK-N%C3%A1stroje) · [Zmeny živého servera](SK-Zmeny-servera) · **História vydaní** · [Bezpečnosť](SK-Bezpe%C4%8Dnos%C5%A5)
+
+
 
 Od verzie 2.13.2 vydania na GitHube, dokumentácia a ukážkový server používajú verziu zverejnenú v [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/cz.psihotelchyne%2Fdog-hotel/versions/latest). Skoršie vydania používali nezávislé číslovanie. Zmeny hostovaných nástrojov nájdete v [zozname zmien ostrého servera](SK-Zmeny-servera).
 
@@ -12,13 +18,13 @@ V tejto verzii nebola opravená žiadna známa zraniteľnosť.
 
 ## 1.3.1 (2026-12-19)
 
-- [docs/agent-guide.md](Guide-for-AI-agents) a jeho česká kópia uvádzajú, že horná hranica ponuky môže zahŕňať príplatok za šteňa do 12 mesiacov rovnako ako za nekastrovaného psa.
+- [docs/agent-guide.md](SK-Pr%C3%ADru%C4%8Dka-pre-agentov-AI) a jeho česká kópia uvádzajú, že horná hranica ponuky môže zahŕňať príplatok za šteňa do 12 mesiacov rovnako ako za nekastrovaného psa.
 
 V tejto verzii nebola opravená žiadna známa zraniteľnosť.
 
 ## 1.3.0 (2026-12-19)
 
-- Pridaný nástroj iba na čítanie `prepare_inquiry_form` do [docs/tools.md](Tools), do tabuliek nástrojov v oboch README a do ukážkového servera, ktorý ho preposiela hotelu. Vracia odkaz na formulár dopytu, ktorý neobsahuje kontaktné údaje osoby.
+- Pridaný nástroj iba na čítanie `prepare_inquiry_form` do [docs/tools.md](SK-N%C3%A1stroje), do tabuliek nástrojov v oboch README a do ukážkového servera, ktorý ho preposiela hotelu. Vracia odkaz na formulár dopytu, ktorý neobsahuje kontaktné údaje osoby.
 - Ukážkový server odmietne neznámy parameter podľa jeho názvu, aj vnútri `dogs`, a pred preposlaním čohokoľvek odmietne e-mailovú adresu alebo telefónne číslo vo voľnom texte odkazu na formulár. Jeho pokyny žiadajú súhlas pred požiadaním o kontaktné údaje.
 - [AGENTS.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/AGENTS.md) hovorí, ako agent používa nástroje hotela.
 - Obe README uvádzajú, ktoré údaje nástroje na čítanie prijímajú a že iba `send_inquiry` prijíma kontaktné údaje.

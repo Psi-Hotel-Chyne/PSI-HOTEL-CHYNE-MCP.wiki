@@ -1,4 +1,10 @@
+# Dziennik zmian
+
 [English](Release-changelog) · [Česky](Historie-vyd%C3%A1n%C3%AD) · [Slovenčina](SK-Hist%C3%B3ria-vydan%C3%AD) · **Polski** · [Deutsch](DE-Versionshistorie) · [Українська](UK-%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F-%D0%B2%D0%B8%D0%BF%D1%83%D1%81%D0%BA%D1%96%D0%B2)
+
+[Strona główna](PL-Strona-g%C5%82%C3%B3wna) · [Połączenie i przykłady](PL-Po%C5%82%C4%85czenie-i-przyk%C5%82ady) · [Poradnik dla agentów AI](PL-Poradnik-dla-agent%C3%B3w-AI) · [Narzędzia](PL-Narz%C4%99dzia) · [Zmiany serwera produkcyjnego](PL-Zmiany-serwera) · **Historia wydań** · [Bezpieczeństwo](PL-Bezpiecze%C5%84stwo)
+
+
 
 Od wersji 2.13.2 wydania na GitHubie, dokumentacja i serwer przykładowy używają wersji opublikowanej w [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/cz.psihotelchyne%2Fdog-hotel/versions/latest). Wcześniejsze wydania miały niezależną numerację. Zmiany w hostowanych narzędziach opisuje [dziennik zmian działającego serwera](PL-Zmiany-serwera).
 
@@ -12,13 +18,13 @@ W tej wersji nie naprawiono żadnej znanej luki.
 
 ## 1.3.1 (2026-12-19)
 
-- [docs/agent-guide.md](Guide-for-AI-agents) i jego czeska kopia mówią, że górny koniec wyceny może obejmować dopłatę za szczenię do 12 miesięcy oraz za niewykastrowanego psa.
+- [docs/agent-guide.md](PL-Poradnik-dla-agent%C3%B3w-AI) i jego czeska kopia mówią, że górny koniec wyceny może obejmować dopłatę za szczenię do 12 miesięcy oraz za niewykastrowanego psa.
 
 W tej wersji nie naprawiono żadnej znanej luki.
 
 ## 1.3.0 (2026-12-19)
 
-- Dodano narzędzie tylko do odczytu `prepare_inquiry_form` do [docs/tools.md](Tools), do tabel narzędzi w obu plikach README i do serwera przykładowego, który przekazuje je do hotelu. Zwraca ono link do formularza zapytania, który nie zawiera danych kontaktowych osoby.
+- Dodano narzędzie tylko do odczytu `prepare_inquiry_form` do [docs/tools.md](PL-Narz%C4%99dzia), do tabel narzędzi w obu plikach README i do serwera przykładowego, który przekazuje je do hotelu. Zwraca ono link do formularza zapytania, który nie zawiera danych kontaktowych osoby.
 - Serwer przykładowy odrzuca nieznany parametr, podając jego nazwę, także wewnątrz `dogs`, i odrzuca adres e-mail lub numer telefonu w dowolnym tekście linku do formularza, zanim cokolwiek zostanie przekazane dalej. Jego instrukcje wymagają zgody, zanim zostaną zażądane dane kontaktowe.
 - [AGENTS.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/AGENTS.md) opisuje, jak agent korzysta z narzędzi hotelu.
 - Oba pliki README mówią, jakie dane przyjmują narzędzia tylko do odczytu i że tylko `send_inquiry` przyjmuje dane kontaktowe.

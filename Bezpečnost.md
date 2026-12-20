@@ -1,6 +1,9 @@
+# Bezpečnost
+
 [English](Security) · **Česky** · [Slovenčina](SK-Bezpe%C4%8Dnos%C5%A5) · [Polski](PL-Bezpiecze%C5%84stwo) · [Deutsch](DE-Sicherheit) · [Українська](UK-%D0%91%D0%B5%D0%B7%D0%BF%D0%B5%D0%BA%D0%B0)
 
-## Česky
+[Úvod](%C3%9Avod) · [Připojení a příklady](P%C5%99ipojen%C3%AD-a-p%C5%99%C3%ADklady) · [Průvodce pro agenty AI](Pr%C5%AFvodce-pro-agenty-AI) · [Nástroje](N%C3%A1stroje) · [Změny živého serveru](Zm%C4%9Bny-%C5%BEiv%C3%A9ho-serveru) · [Historie vydání](Historie-vyd%C3%A1n%C3%AD) · **Bezpečnost**
+
 
 ### Jak nahlásit zranitelnost
 

@@ -1,4 +1,10 @@
+# Přehled změn
+
 [English](Release-changelog) · **Česky** · [Slovenčina](SK-Hist%C3%B3ria-vydan%C3%AD) · [Polski](PL-Historia-wyda%C5%84) · [Deutsch](DE-Versionshistorie) · [Українська](UK-%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F-%D0%B2%D0%B8%D0%BF%D1%83%D1%81%D0%BA%D1%96%D0%B2)
+
+[Úvod](%C3%9Avod) · [Připojení a příklady](P%C5%99ipojen%C3%AD-a-p%C5%99%C3%ADklady) · [Průvodce pro agenty AI](Pr%C5%AFvodce-pro-agenty-AI) · [Nástroje](N%C3%A1stroje) · [Změny živého serveru](Zm%C4%9Bny-%C5%BEiv%C3%A9ho-serveru) · **Historie vydání** · [Bezpečnost](Bezpe%C4%8Dnost)
+
+
 
 Od verze 2.13.2 používají vydání na GitHubu, dokumentace i ukázkový server verzi publikovanou v registru [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/cz.psihotelchyne%2Fdog-hotel/versions/latest). Starší vydání používala samostatné číslování. Změny hostovaných nástrojů najdete v [přehledu změn živého serveru](Zm%C4%9Bny-%C5%BEiv%C3%A9ho-serveru).
 
@@ -12,13 +18,13 @@ V této verzi nebyla opravena žádná známá zranitelnost.
 
 ## 1.3.1 (2026-12-19)
 
-- Dokument [docs/agent-guide.md](Guide-for-AI-agents) a jeho česká verze uvádějí, že horní hranice cenové nabídky může zahrnovat příplatek za štěně do 12 měsíců i za nekastrovaného psa.
+- Dokument [docs/agent-guide.md](Pr%C5%AFvodce-pro-agenty-AI) a jeho česká verze uvádějí, že horní hranice cenové nabídky může zahrnovat příplatek za štěně do 12 měsíců i za nekastrovaného psa.
 
 V této verzi nebyla opravena žádná známá zranitelnost.
 
 ## 1.3.0 (2026-12-19)
 
-- Do dokumentu [docs/tools.md](Tools), do tabulek nástrojů v obou souborech README a do ukázkového serveru, který jej přeposílá hotelu, byl přidán nástroj pouze pro čtení `prepare_inquiry_form`. Vrací odkaz na poptávkový formulář, který nepřenáší žádné kontaktní údaje zájemce.
+- Do dokumentu [docs/tools.md](N%C3%A1stroje), do tabulek nástrojů v obou souborech README a do ukázkového serveru, který jej přeposílá hotelu, byl přidán nástroj pouze pro čtení `prepare_inquiry_form`. Vrací odkaz na poptávkový formulář, který nepřenáší žádné kontaktní údaje zájemce.
 - Ukázkový server odmítá neznámý parametr podle jeho názvu, a to i uvnitř pole `dogs`, a před jakýmkoli přeposláním zamítne e-mailovou adresu nebo telefonní číslo ve volném textu odkazu na formulář. Jeho instrukce požadují souhlas před vyžádáním kontaktních údajů.
 - Soubor [AGENTS.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/AGENTS.md) popisuje, jak agent používá nástroje hotelu.
 - Oba soubory README uvádějí, jaké údaje přijímají nástroje pro čtení a že kontaktní údaje přijímá pouze nástroj `send_inquiry`.

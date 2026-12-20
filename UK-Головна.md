@@ -1,8 +1,10 @@
-[English](Home) · [Česky](%C3%9Avod) · [Slovenčina](SK-%C3%9Avod) · [Polski](PL-Strona-g%C5%82%C3%B3wna) · [Deutsch](DE-Startseite) · **Українська**
-
 # MCP-сервер Psí hotel Chýně
 
-[AGPL-3.0](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/LICENSE)
+[English](Home) · [Česky](%C3%9Avod) · [Slovenčina](SK-%C3%9Avod) · [Polski](PL-Strona-g%C5%82%C3%B3wna) · [Deutsch](DE-Startseite) · **Українська**
+
+**Головна** · [Підключення та приклади](UK-%D0%9F%D1%96%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%BD%D1%8F-%D1%82%D0%B0-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B8) · [Посібник для AI-агентів](UK-%D0%9F%D0%BE%D1%81%D1%96%D0%B1%D0%BD%D0%B8%D0%BA-%D0%B4%D0%BB%D1%8F-AI-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%96%D0%B2) · [Інструменти](UK-%D0%86%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8) · [Зміни робочого сервера](UK-%D0%97%D0%BC%D1%96%D0%BD%D0%B8-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B0) · [Історія випусків](UK-%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F-%D0%B2%D0%B8%D0%BF%D1%83%D1%81%D0%BA%D1%96%D0%B2) · [Безпека](UK-%D0%91%D0%B5%D0%B7%D0%BF%D0%B5%D0%BA%D0%B0)
+
+
 
 [![MCP Observatory risk grade](https://mcpobservatory.com/servers/github:Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/badge/risk-square.svg)](https://mcpobservatory.com/servers/github:Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/security)
 [![Better Stack Badge](https://incidents.betterstack.com/status-badges/v1/monitor/37bc9.svg)](https://incidents.betterstack.com/?utm_source=status_badge)
@@ -66,3 +68,17 @@ Psí hotel Chýně є готелем для собак у Chýně поблизу
 - [Документ OpenAPI тих самих послуг у вигляді REST API](https://psihotelchyne.cz/api/ai/openapi.json)
 - [Ця документація у вікі](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/wiki/UK-%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%B0)
 - [Запис у MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/cz.psihotelchyne%2Fdog-hotel/versions/latest) (`cz.psihotelchyne/dog-hotel`)
+
+## Зворотний зв'язок і внесок
+
+- [Повідомити про помилку, запропонувати зміну або поставити запитання](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/issues/new/choose). Звернення (issues) є публічними. Не вказуйте в них деталей запитів.
+- [Повідомити про бар'єр доступності](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/ACCESSIBILITY.md) або [конфіденційно повідомити про вразливість](UK-%D0%91%D0%B5%D0%B7%D0%BF%D0%B5%D0%BA%D0%B0).
+- [Як зробити внесок](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CONTRIBUTING.md) пояснює, як подати патч через звернення (issue) і хто може відкрити pull request.
+- [Кодекс поведінки](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CODE_OF_CONDUCT.md) та [журнал змін](UK-%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F-%D0%B2%D0%B8%D0%BF%D1%83%D1%81%D0%BA%D1%96%D0%B2).
+
+## Ліцензія
+
+Copyright © 2026 Psí hotel Chýně. Ліцензовано за GNU Affero General Public License, лише версія 3, див. [LICENSE](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/LICENSE): кожен, хто поширює копію, змінену чи незмінену, надає її одержувачам вихідний код за тією самою ліцензією. Кожен, хто надає іншим можливість користуватися зміненою версією через мережу, пропонує цим користувачам вихідний код. Назва, логотип і фотографії готелю не ліцензуються. Додаткові умови, умови використання робочого сервера та обмеження відповідальності наведено в [NOTICE.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/NOTICE.md).
+
+Створив Clamier.
+За допомогою інструментів: Claude, Codex, Google і власного розуму.

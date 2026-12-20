@@ -1,4 +1,9 @@
+# Połączenie i przykłady
+
 [English](Connection-and-examples) · [Česky](P%C5%99ipojen%C3%AD-a-p%C5%99%C3%ADklady) · [Slovenčina](SK-Pripojenie-a-pr%C3%ADklady) · **Polski** · [Deutsch](DE-Verbindung-und-Beispiele) · [Українська](UK-%D0%9F%D1%96%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%BD%D1%8F-%D1%82%D0%B0-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B8)
+
+[Strona główna](PL-Strona-g%C5%82%C3%B3wna) · **Połączenie i przykłady** · [Poradnik dla agentów AI](PL-Poradnik-dla-agent%C3%B3w-AI) · [Narzędzia](PL-Narz%C4%99dzia) · [Zmiany serwera produkcyjnego](PL-Zmiany-serwera) · [Historia wydań](PL-Historia-wyda%C5%84) · [Bezpieczeństwo](PL-Bezpiecze%C5%84stwo)
+
 
 ## Adres i transport
 

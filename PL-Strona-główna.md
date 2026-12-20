@@ -1,8 +1,10 @@
-[English](Home) · [Česky](%C3%9Avod) · [Slovenčina](SK-%C3%9Avod) · **Polski** · [Deutsch](DE-Startseite) · [Українська](UK-%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%B0)
-
 # Serwer MCP Psiego hotelu Chýně
 
-[AGPL-3.0](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/LICENSE)
+[English](Home) · [Česky](%C3%9Avod) · [Slovenčina](SK-%C3%9Avod) · **Polski** · [Deutsch](DE-Startseite) · [Українська](UK-%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%B0)
+
+**Strona główna** · [Połączenie i przykłady](PL-Po%C5%82%C4%85czenie-i-przyk%C5%82ady) · [Poradnik dla agentów AI](PL-Poradnik-dla-agent%C3%B3w-AI) · [Narzędzia](PL-Narz%C4%99dzia) · [Zmiany serwera produkcyjnego](PL-Zmiany-serwera) · [Historia wydań](PL-Historia-wyda%C5%84) · [Bezpieczeństwo](PL-Bezpiecze%C5%84stwo)
+
+
 
 [![MCP Observatory risk grade](https://mcpobservatory.com/servers/github:Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/badge/risk-square.svg)](https://mcpobservatory.com/servers/github:Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/security)
 [![Better Stack Badge](https://incidents.betterstack.com/status-badges/v1/monitor/37bc9.svg)](https://incidents.betterstack.com/?utm_source=status_badge)
@@ -66,3 +68,17 @@ Opis rozmowy krok po kroku znajduje się w [przewodniku dla agentów AI](PL-Pora
 - [Dokument OpenAPI tych samych usług jako API REST](https://psihotelchyne.cz/api/ai/openapi.json)
 - [Ta dokumentacja w wiki](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/wiki/PL-Strona-g%C5%82%C3%B3wna)
 - [Wpis w MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/cz.psihotelchyne%2Fdog-hotel/versions/latest) (`cz.psihotelchyne/dog-hotel`)
+
+## Opinie i wkład
+
+- [Proszę zgłosić błąd, zaproponować zmianę lub zadać pytanie](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/issues/new/choose). Zgłoszenia są publiczne. Nie należy umieszczać w nich szczegółów zapytania.
+- [Proszę zgłosić barierę dostępności](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/ACCESSIBILITY.md) lub [poufnie zgłosić lukę](PL-Bezpiecze%C5%84stwo).
+- [Jak współtworzyć projekt](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CONTRIBUTING.md) wyjaśnia, jak przesłać poprawkę przez zgłoszenie i kto może otworzyć pull request.
+- [Kodeks postępowania](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CODE_OF_CONDUCT.md) i [dziennik zmian](PL-Historia-wyda%C5%84).
+
+## Licencja
+
+Copyright © 2026 Psí hotel Chýně. Utwór jest udostępniany na licencji GNU Affero General Public License, wyłącznie w wersji 3, zob. [LICENSE](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/LICENSE): każdy, kto rozpowszechnia kopię, zmienioną lub nie, przekazuje jej odbiorcom kod źródłowy na tej samej licencji. Każdy, kto pozwala innym korzystać ze zmienionej wersji przez sieć, udostępnia tym użytkownikom kod źródłowy. Nazwa, logo i zdjęcia hotelu nie są objęte licencją. Dodatkowe warunki, warunki korzystania z działającego serwera i ograniczenia odpowiedzialności znajdują się w [NOTICE.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/NOTICE.md).
+
+Wykonane przez Clamier.
+Za pomocą narzędzi: Claude, Codex i Google oraz mój mózg.

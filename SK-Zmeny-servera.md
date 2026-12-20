@@ -1,4 +1,10 @@
+# Zoznam zmien ostrého servera
+
 [English](Live-server-changelog) · [Česky](Zm%C4%9Bny-%C5%BEiv%C3%A9ho-serveru) · **Slovenčina** · [Polski](PL-Zmiany-serwera) · [Deutsch](DE-Server%C3%A4nderungen) · [Українська](UK-%D0%97%D0%BC%D1%96%D0%BD%D0%B8-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B0)
+
+[Úvod](SK-%C3%9Avod) · [Pripojenie a príklady](SK-Pripojenie-a-pr%C3%ADklady) · [Príručka pre agentov AI](SK-Pr%C3%ADru%C4%8Dka-pre-agentov-AI) · [Nástroje](SK-N%C3%A1stroje) · **Zmeny živého servera** · [História vydaní](SK-Hist%C3%B3ria-vydan%C3%AD) · [Bezpečnosť](SK-Bezpe%C4%8Dnos%C5%A5)
+
+
 
 Zmeny ostrého MCP servera hotela na adrese `https://psihotelchyne.cz/mcp`, ktoré môže MCP klient alebo AI asistent spozorovať. Od verzie 2.13.2 ukážkový server a dokumentácia nasledujú verziu z MCP Registry. Poznámky k vydaniu nájdete v [CHANGELOG.sk.md](SK-Hist%C3%B3ria-vydan%C3%AD).
 

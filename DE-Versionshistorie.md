@@ -1,4 +1,10 @@
+# Änderungsprotokoll
+
 [English](Release-changelog) · [Česky](Historie-vyd%C3%A1n%C3%AD) · [Slovenčina](SK-Hist%C3%B3ria-vydan%C3%AD) · [Polski](PL-Historia-wyda%C5%84) · **Deutsch** · [Українська](UK-%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F-%D0%B2%D0%B8%D0%BF%D1%83%D1%81%D0%BA%D1%96%D0%B2)
+
+[Startseite](DE-Startseite) · [Verbindung und Beispiele](DE-Verbindung-und-Beispiele) · [Leitfaden für KI-Agenten](DE-Leitfaden-f%C3%BCr-KI-Agenten) · [Werkzeuge](DE-Werkzeuge) · [Änderungen am Live-Server](DE-Server%C3%A4nderungen) · **Versionshistorie** · [Sicherheit](DE-Sicherheit)
+
+
 
 Ab 2.13.2 verwenden die GitHub-Releases, die Dokumentation und der Beispielserver die im [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/cz.psihotelchyne%2Fdog-hotel/versions/latest) veröffentlichte Version. Frühere Releases verwendeten eine eigene Nummerierung. Änderungen an den gehosteten Werkzeugen finden Sie im [Änderungsprotokoll des Live-Servers](DE-Server%C3%A4nderungen).
 
@@ -12,13 +18,13 @@ In dieser Version wurde keine bekannte Sicherheitslücke behoben.
 
 ## 1.3.1 (2026-12-19)
 
-- [docs/agent-guide.md](Guide-for-AI-agents) und seine tschechische Fassung sagen, dass das obere Ende einer Preisauskunft einen Zuschlag für einen Welpen bis 12 Monate sowie für einen unkastrierten Rüden enthalten kann.
+- [docs/agent-guide.md](DE-Leitfaden-f%C3%BCr-KI-Agenten) und seine tschechische Fassung sagen, dass das obere Ende einer Preisauskunft einen Zuschlag für einen Welpen bis 12 Monate sowie für einen unkastrierten Rüden enthalten kann.
 
 In dieser Version wurde keine bekannte Sicherheitslücke behoben.
 
 ## 1.3.0 (2026-12-19)
 
-- Das schreibgeschützte Werkzeug `prepare_inquiry_form` wurde zu [docs/tools.md](Tools), zu den Werkzeugtabellen beider READMEs und zum Beispielserver hinzugefügt, der es an das Hotel weiterleitet. Es gibt einen Link zum Anfrageformular zurück, der keine Kontaktdaten der Person enthält.
+- Das schreibgeschützte Werkzeug `prepare_inquiry_form` wurde zu [docs/tools.md](DE-Werkzeuge), zu den Werkzeugtabellen beider READMEs und zum Beispielserver hinzugefügt, der es an das Hotel weiterleitet. Es gibt einen Link zum Anfrageformular zurück, der keine Kontaktdaten der Person enthält.
 - Der Beispielserver lehnt einen unbekannten Parameter unter Nennung seines Namens ab, auch innerhalb von `dogs`, und weist eine E-Mail-Adresse oder eine Telefonnummer im Freitext eines Formularlinks zurück, bevor etwas weitergeleitet wird. Seine Anweisungen verlangen die Einwilligung, bevor Kontaktdaten erfragt werden.
 - [AGENTS.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/AGENTS.md) beschreibt, wie ein Agent die Hotelwerkzeuge verwendet.
 - Beide READMEs sagen, welche Angaben die lesenden Werkzeuge akzeptieren und dass nur `send_inquiry` Kontaktdaten aufnimmt.

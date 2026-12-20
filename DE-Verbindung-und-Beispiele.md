@@ -1,4 +1,9 @@
+# Verbindung und Beispiele
+
 [English](Connection-and-examples) · [Česky](P%C5%99ipojen%C3%AD-a-p%C5%99%C3%ADklady) · [Slovenčina](SK-Pripojenie-a-pr%C3%ADklady) · [Polski](PL-Po%C5%82%C4%85czenie-i-przyk%C5%82ady) · **Deutsch** · [Українська](UK-%D0%9F%D1%96%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%BD%D1%8F-%D1%82%D0%B0-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B8)
+
+[Startseite](DE-Startseite) · **Verbindung und Beispiele** · [Leitfaden für KI-Agenten](DE-Leitfaden-f%C3%BCr-KI-Agenten) · [Werkzeuge](DE-Werkzeuge) · [Änderungen am Live-Server](DE-Server%C3%A4nderungen) · [Versionshistorie](DE-Versionshistorie) · [Sicherheit](DE-Sicherheit)
+
 
 ## Endpunkt und Transport
 

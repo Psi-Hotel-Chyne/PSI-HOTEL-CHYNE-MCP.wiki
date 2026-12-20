@@ -1,4 +1,10 @@
+# MCP tools
+
 **English** · [Česky](N%C3%A1stroje) · [Slovenčina](SK-N%C3%A1stroje) · [Polski](PL-Narz%C4%99dzia) · [Deutsch](DE-Werkzeuge) · [Українська](UK-%D0%86%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8)
+
+[Home](Home) · [Connection and examples](Connection-and-examples) · [Guide for AI agents](Guide-for-AI-agents) · **Tools** · [Live server changelog](Live-server-changelog) · [Release changelog](Release-changelog) · [Security](Security)
+
+
 
 The meaning columns reproduce descriptions from the schemas where provided.
 

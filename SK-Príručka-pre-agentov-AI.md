@@ -1,4 +1,10 @@
+# Sprievodca pre AI agentov
+
 [English](Guide-for-AI-agents) · [Česky](Pr%C5%AFvodce-pro-agenty-AI) · **Slovenčina** · [Polski](PL-Poradnik-dla-agent%C3%B3w-AI) · [Deutsch](DE-Leitfaden-f%C3%BCr-KI-Agenten) · [Українська](UK-%D0%9F%D0%BE%D1%81%D1%96%D0%B1%D0%BD%D0%B8%D0%BA-%D0%B4%D0%BB%D1%8F-AI-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%96%D0%B2)
+
+[Úvod](SK-%C3%9Avod) · [Pripojenie a príklady](SK-Pripojenie-a-pr%C3%ADklady) · **Príručka pre agentov AI** · [Nástroje](SK-N%C3%A1stroje) · [Zmeny živého servera](SK-Zmeny-servera) · [História vydaní](SK-Hist%C3%B3ria-vydan%C3%AD) · [Bezpečnosť](SK-Bezpe%C4%8Dnos%C5%A5)
+
+
 
 Tento sprievodca vám pomáha poradiť osobe, ktorá sa pýtala na služby hotela pre svojho psa. Zámerne neuvádza žiadne ceny, limity ani podmienky, pretože sa menia. Používajte aktuálne zdroje.
 

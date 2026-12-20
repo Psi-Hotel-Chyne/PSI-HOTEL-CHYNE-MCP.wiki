@@ -1,4 +1,10 @@
+# Narzędzia MCP
+
 [English](Tools) · [Česky](N%C3%A1stroje) · [Slovenčina](SK-N%C3%A1stroje) · **Polski** · [Deutsch](DE-Werkzeuge) · [Українська](UK-%D0%86%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8)
+
+[Strona główna](PL-Strona-g%C5%82%C3%B3wna) · [Połączenie i przykłady](PL-Po%C5%82%C4%85czenie-i-przyk%C5%82ady) · [Poradnik dla agentów AI](PL-Poradnik-dla-agent%C3%B3w-AI) · **Narzędzia** · [Zmiany serwera produkcyjnego](PL-Zmiany-serwera) · [Historia wydań](PL-Historia-wyda%C5%84) · [Bezpieczeństwo](PL-Bezpiecze%C5%84stwo)
+
+
 
 Kolumny znaczeń odtwarzają opisy ze schematów tam, gdzie zostały podane.
 

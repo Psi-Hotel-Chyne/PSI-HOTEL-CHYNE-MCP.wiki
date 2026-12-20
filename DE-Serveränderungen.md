@@ -1,4 +1,10 @@
+# Änderungsprotokoll des Live-Servers
+
 [English](Live-server-changelog) · [Česky](Zm%C4%9Bny-%C5%BEiv%C3%A9ho-serveru) · [Slovenčina](SK-Zmeny-servera) · [Polski](PL-Zmiany-serwera) · **Deutsch** · [Українська](UK-%D0%97%D0%BC%D1%96%D0%BD%D0%B8-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B0)
+
+[Startseite](DE-Startseite) · [Verbindung und Beispiele](DE-Verbindung-und-Beispiele) · [Leitfaden für KI-Agenten](DE-Leitfaden-f%C3%BCr-KI-Agenten) · [Werkzeuge](DE-Werkzeuge) · **Änderungen am Live-Server** · [Versionshistorie](DE-Versionshistorie) · [Sicherheit](DE-Sicherheit)
+
+
 
 Änderungen des Live-MCP-Servers des Hotels unter `https://psihotelchyne.cz/mcp`, die ein MCP-Client oder ein KI-Assistent bemerken kann. Seit 2.13.2 folgen der Beispielserver und die Dokumentation der Version der MCP Registry. Die Versionshinweise stehen in [CHANGELOG.de.md](DE-Versionshistorie).
 

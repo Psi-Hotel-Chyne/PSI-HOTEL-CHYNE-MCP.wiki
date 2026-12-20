@@ -1,6 +1,9 @@
+# Security
+
 **English** · [Česky](Bezpe%C4%8Dnost) · [Slovenčina](SK-Bezpe%C4%8Dnos%C5%A5) · [Polski](PL-Bezpiecze%C5%84stwo) · [Deutsch](DE-Sicherheit) · [Українська](UK-%D0%91%D0%B5%D0%B7%D0%BF%D0%B5%D0%BA%D0%B0)
 
-## English
+[Home](Home) · [Connection and examples](Connection-and-examples) · [Guide for AI agents](Guide-for-AI-agents) · [Tools](Tools) · [Live server changelog](Live-server-changelog) · [Release changelog](Release-changelog) · **Security**
+
 
 ### Report a vulnerability
 

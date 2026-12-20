@@ -1,4 +1,9 @@
+# Připojení a příklady
+
 [English](Connection-and-examples) · **Česky** · [Slovenčina](SK-Pripojenie-a-pr%C3%ADklady) · [Polski](PL-Po%C5%82%C4%85czenie-i-przyk%C5%82ady) · [Deutsch](DE-Verbindung-und-Beispiele) · [Українська](UK-%D0%9F%D1%96%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%BD%D1%8F-%D1%82%D0%B0-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B8)
+
+[Úvod](%C3%9Avod) · **Připojení a příklady** · [Průvodce pro agenty AI](Pr%C5%AFvodce-pro-agenty-AI) · [Nástroje](N%C3%A1stroje) · [Změny živého serveru](Zm%C4%9Bny-%C5%BEiv%C3%A9ho-serveru) · [Historie vydání](Historie-vyd%C3%A1n%C3%AD) · [Bezpečnost](Bezpe%C4%8Dnost)
+
 
 ## Adresa a způsob připojení
 

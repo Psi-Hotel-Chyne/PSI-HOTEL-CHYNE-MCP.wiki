@@ -1,4 +1,10 @@
+# Leitfaden für KI-Agenten
+
 [English](Guide-for-AI-agents) · [Česky](Pr%C5%AFvodce-pro-agenty-AI) · [Slovenčina](SK-Pr%C3%ADru%C4%8Dka-pre-agentov-AI) · [Polski](PL-Poradnik-dla-agent%C3%B3w-AI) · **Deutsch** · [Українська](UK-%D0%9F%D0%BE%D1%81%D1%96%D0%B1%D0%BD%D0%B8%D0%BA-%D0%B4%D0%BB%D1%8F-AI-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%96%D0%B2)
+
+[Startseite](DE-Startseite) · [Verbindung und Beispiele](DE-Verbindung-und-Beispiele) · **Leitfaden für KI-Agenten** · [Werkzeuge](DE-Werkzeuge) · [Änderungen am Live-Server](DE-Server%C3%A4nderungen) · [Versionshistorie](DE-Versionshistorie) · [Sicherheit](DE-Sicherheit)
+
+
 
 Dieser Leitfaden hilft Ihnen, eine Person zu beraten, die nach den Leistungen des Hotels für ihren Hund gefragt hat. Er nennt bewusst keine Preise, Grenzen oder Bedingungen, weil sie sich ändern. Verwenden Sie aktuelle Quellen.
 

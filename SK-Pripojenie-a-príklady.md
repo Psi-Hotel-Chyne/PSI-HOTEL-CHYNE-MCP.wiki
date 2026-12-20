@@ -1,4 +1,9 @@
+# Pripojenie a príklady
+
 [English](Connection-and-examples) · [Česky](P%C5%99ipojen%C3%AD-a-p%C5%99%C3%ADklady) · **Slovenčina** · [Polski](PL-Po%C5%82%C4%85czenie-i-przyk%C5%82ady) · [Deutsch](DE-Verbindung-und-Beispiele) · [Українська](UK-%D0%9F%D1%96%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%BD%D1%8F-%D1%82%D0%B0-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B8)
+
+[Úvod](SK-%C3%9Avod) · **Pripojenie a príklady** · [Príručka pre agentov AI](SK-Pr%C3%ADru%C4%8Dka-pre-agentov-AI) · [Nástroje](SK-N%C3%A1stroje) · [Zmeny živého servera](SK-Zmeny-servera) · [História vydaní](SK-Hist%C3%B3ria-vydan%C3%AD) · [Bezpečnosť](SK-Bezpe%C4%8Dnos%C5%A5)
+
 
 ## Koncový bod a prenos
 

@@ -1,4 +1,10 @@
+# Přehled změn živého serveru
+
 [English](Live-server-changelog) · **Česky** · [Slovenčina](SK-Zmeny-servera) · [Polski](PL-Zmiany-serwera) · [Deutsch](DE-Server%C3%A4nderungen) · [Українська](UK-%D0%97%D0%BC%D1%96%D0%BD%D0%B8-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B0)
+
+[Úvod](%C3%9Avod) · [Připojení a příklady](P%C5%99ipojen%C3%AD-a-p%C5%99%C3%ADklady) · [Průvodce pro agenty AI](Pr%C5%AFvodce-pro-agenty-AI) · [Nástroje](N%C3%A1stroje) · **Změny živého serveru** · [Historie vydání](Historie-vyd%C3%A1n%C3%AD) · [Bezpečnost](Bezpe%C4%8Dnost)
+
+
 
 Změny živého MCP serveru hotelu na adrese `https://psihotelchyne.cz/mcp`, které může zaznamenat MCP klient nebo AI asistent. Od verze 2.13.2 se ukázkový server a dokumentace řídí verzí v registru MCP Registry. Poznámky k vydání najdete v souboru [CHANGELOG.cs.md](Historie-vyd%C3%A1n%C3%AD).
 

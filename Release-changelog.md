@@ -1,4 +1,10 @@
+# Changelog
+
 **English** · [Česky](Historie-vyd%C3%A1n%C3%AD) · [Slovenčina](SK-Hist%C3%B3ria-vydan%C3%AD) · [Polski](PL-Historia-wyda%C5%84) · [Deutsch](DE-Versionshistorie) · [Українська](UK-%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F-%D0%B2%D0%B8%D0%BF%D1%83%D1%81%D0%BA%D1%96%D0%B2)
+
+[Home](Home) · [Connection and examples](Connection-and-examples) · [Guide for AI agents](Guide-for-AI-agents) · [Tools](Tools) · [Live server changelog](Live-server-changelog) · **Release changelog** · [Security](Security)
+
+
 
 Starting with 2.13.2, GitHub releases, documentation and the example server use the version published in the [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/cz.psihotelchyne%2Fdog-hotel/versions/latest). Earlier releases used independent numbering. See the [live server changelog](Live-server-changelog) for changes to the hosted tools.
 
