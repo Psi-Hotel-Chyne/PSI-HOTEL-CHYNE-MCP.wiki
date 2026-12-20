@@ -39,7 +39,7 @@ Zranitelnosti hlaste soukromě podle [bezpečnostních zásad](https://github.co
 
 ## Verze
 
-[Dokumentace a ukázkový server 1.3.1](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CHANGELOG.md) · [Poslední popsaná změna MCP 2.13.2](Live-server-changelog). Verzi běžícího serveru uvádí `serverInfo.version` v odpovědi na `initialize`.
+[Vydání na GitHubu a ukázkový server 2.13.2](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/releases/tag/v2.13.2) · [Poslední popsaná změna MCP 2.13.2](Live-server-changelog). Verzi běžícího serveru uvádí `serverInfo.version` v odpovědi na `initialize`.
 
 ## Stránky
 

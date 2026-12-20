@@ -39,7 +39,7 @@ Report vulnerabilities privately under the [security policy](https://github.com/
 
 ## Versions
 
-[Documentation and example server 1.3.1](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CHANGELOG.md) · [Latest documented MCP change 2.13.2](Live-server-changelog). Check `serverInfo.version` in the `initialize` response for the running version.
+[GitHub release and example server 2.13.2](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/releases/tag/v2.13.2) · [Latest documented MCP change 2.13.2](Live-server-changelog). Check `serverInfo.version` in the `initialize` response for the running version.
 
 ## Pages
 

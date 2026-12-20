@@ -19,7 +19,7 @@ Add a remote server in your MCP client, select Streamable HTTP and set its URL a
 
 ## Try it safely with the example server
 
-The folder [example-server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server) holds a small MCP server that runs on your computer. Version 1.3.1 forwards all four read-only tools to the live server, including `prepare_inquiry_form`. Use fictional details. It simulates `send_inquiry` locally and sends no inquiry to the hotel.
+The folder [example-server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server) holds a small MCP server that runs on your computer. It forwards all four read-only tools to the live server, including `prepare_inquiry_form`. Use fictional details. It simulates `send_inquiry` locally and sends no inquiry to the hotel.
 
 You need Node.js 20 or newer.
 

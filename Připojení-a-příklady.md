@@ -19,7 +19,7 @@ V klientovi MCP přidejte vzdálený server, vyberte Streamable HTTP a zadejte a
 
 ## Bezpečné vyzkoušení: ukázkový server
 
-Ve složce [example-server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server) je malý MCP server, který běží na vašem počítači. Verze 1.3.1 předává živému serveru požadavky všech čtyř nástrojů pro čtení včetně `prepare_inquiry_form`. Používejte smyšlené údaje. Volání `send_inquiry` simuluje místně a hotelu žádnou poptávku neodešle.
+Ve složce [example-server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server) je malý MCP server, který běží na vašem počítači. Předává živému serveru požadavky všech čtyř nástrojů pro čtení včetně `prepare_inquiry_form`. Používejte smyšlené údaje. Volání `send_inquiry` simuluje místně a hotelu žádnou poptávku neodešle.
 
 Potřebujete Node.js 20 nebo novější.
 
