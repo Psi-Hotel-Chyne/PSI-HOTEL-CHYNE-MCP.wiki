@@ -1,3 +1,6 @@
+[English guide](Guide-for-AI-agents) · [Český průvodce](Průvodce-pro-agenty-AI) · [Examples](Connection-and-examples) · [Příklady](Připojení-a-příklady)
+
+The first four tools are read-only. Only `send_inquiry` sends a real inquiry. Never test it on the live server. Use the [example server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server) for simulations.
 
 The meaning columns reproduce descriptions from the schemas where provided.
 

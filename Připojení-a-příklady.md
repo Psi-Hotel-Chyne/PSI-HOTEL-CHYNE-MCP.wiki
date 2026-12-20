@@ -19,7 +19,7 @@ V klientovi MCP přidejte vzdálený server, vyberte Streamable HTTP a zadejte a
 
 ## Bezpečné vyzkoušení: ukázkový server
 
-Ve složce [example-server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server) je malý MCP server, který běží na vašem počítači. Na pokoje, ceny a obsazenost se ptá živého serveru, takže uvidíte skutečné údaje. `send_inquiry` v něm odeslání jen předstírá: hotelu se nic neodešle a nic se neuloží.
+Ve složce [example-server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server) je malý MCP server, který běží na vašem počítači. Verze 1.3.1 předává živému serveru požadavky všech čtyř nástrojů pro čtení včetně `prepare_inquiry_form`. Používejte smyšlené údaje. Volání `send_inquiry` simuluje místně a hotelu žádnou poptávku neodešle.
 
 Potřebujete Node.js 20 nebo novější.
 
@@ -82,3 +82,53 @@ curl --request POST 'https://psihotelchyne.cz/mcp' \
   --data '{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"get_price_quote","arguments":{"from":"2027-02-14","to":"2027-02-16","dogs":1}}}'
 ```
 
+## Příprava formuláře bez odeslání poptávky
+
+Tento požadavek JSON-RPC používá smyšlené údaje o psovi.
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 4,
+  "method": "tools/call",
+  "params": {
+    "name": "prepare_inquiry_form",
+    "arguments": {
+      "service": "stay",
+      "from": "2027-02-14",
+      "to": "2027-02-16",
+      "variant": "classic",
+      "dogCount": 1,
+      "dogs": [{"name": "Rex", "breed": "mix", "size": "medium", "sex": "male", "bite": "no"}],
+      "language": "cs"
+    }
+  }
+}
+```
+
+Předejte odkaz `inquiry` beze změny. Vysvětlete, že `omitted` obsahuje `language`, protože odkaz nepřenáší jazyk. Do odkazu nikdy nedoplňujte kontaktní údaje. Před odesláním poptávky si přečtěte [průvodce pro agenty](Průvodce-pro-agenty-AI).
+
+## Ukázky odpovědí
+
+Ukázky odpovědí z 16. prosince 2026. Server vrací vždy aktuální údaje.
+
+**`get_hotel_info`**, pokoje:
+
+| Pokoj | Cena za 24 hodin | Počet psů v ceně | Procházky denně | Denní fotka |
+| --- | --- | --- | --- | --- |
+| Classic | 550 Kč | 1 | 0 | Ne |
+| Premium | 650 Kč | 1 | 1 | Ano |
+| Suite | 1 100 Kč | 2 | 0 | Ne |
+| VIP (celý dům, vše v ceně) | 2 200 Kč | 2 | 2 | Ano |
+
+Procházka navíc nad počet v tabulce stojí 200 Kč za psa, a to u všech pokojů včetně VIP.
+
+**`check_availability`**, 14. až 16. února 2027 (server odpovídá anglicky):
+
+> No full or closed day in this range. Occupancy: low. [...] Nothing is reserved.
+
+**`get_price_quote`**, jeden pes, 14. až 16. února 2027:
+
+> Indicative price for 1 dog(s), 2027-02-14 to 2027-02-16: Classic 1 100 to 2 510 Kč; Premium 1 300 to 2 710 Kč; VIP 4 400 Kč. [...] The price is indicative and nothing is reserved.
+
+Cena je rozpětí, protože dotaz neuvedl velikost psa ani údaj o hárání.

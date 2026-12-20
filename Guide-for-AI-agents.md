@@ -1,4 +1,3 @@
-
 [Česky](Pr%C5%AFvodce-pro-agenty-AI)
 
 This guide helps you advise a person who has asked about the hotel's services for their dog. It deliberately gives no prices, limits or conditions because they change. Use current sources.
@@ -18,7 +17,11 @@ This guide helps you advise a person who has asked about the hotel's services fo
 
 Ask for the dates and number of dogs, each dog's weight, whether a female dog is or may come in heat, and whether any dog has ever been aggressive to other dogs. Ask too whether the dog has already been to the hotel; the terms of stay say what applies before a first visit. Ask what matters to the person, such as walks, photos, privacy or budget. Use only their answers.
 
-Request a quote, discuss the offer, show an inquiry summary and obtain clear consent before sending the inquiry. Ask for personal contact details only when the person decides to send an inquiry. The three read tools have no fields for those details.
+Ask one question at a time, offer choices and skip answers already given. Ask about times, extra stays or a promo code only on request. Keep personal contact details out of all four read-only tools and URLs. Use only the fields in [Tools](Tools).
+
+1. Discuss the quote. Before asking for a name, phone number or email address, ask for consent to use them for this inquiry.
+2. **No clear consent:** Use `prepare_inquiry_form` with stay details only. Share the private `inquiry` link unchanged and explain each field in `omitted`. The person adds their own contact details and submits the form. Creating the link sends no inquiry and reserves nothing.
+3. **With consent:** Collect the contact details, then ask for separate approval of the complete summary. Only after approval, set `confirmedByUser` to `true` and call `send_inquiry` once. This sends a non-binding inquiry. Only the hotel can confirm a booking.
 
 ## Choosing a room
 
@@ -50,7 +53,7 @@ Use the person's language. Give the dates, room and indicative range in CZK, exp
 
 ## Before the inquiry
 
-Ask for the person's name, phone number and e-mail after they decide to inquire. Collect the service, dates, room where applicable, dogs' details, times where needed, and any questions or special needs. When the answer in `bite` is yes, ask the question of `biteDog` too. For more dogs than the tool reads records for, the hotel settles the details by phone; see [tool parameters](Tools). Use only details the person supplied. Ask about news e-mails. If the person declines, set `newsletterOptOut` to true. False or omission records no new choice and keeps any earlier preference.
+After consent to share contact details, ask for them. Collect the service, dates, room where applicable, dogs' details, times where needed, and any questions or special needs. When the answer in `bite` is yes, ask the question of `biteDog` too. For more dogs than the tool reads records for, the hotel settles the details by phone; see [tool parameters](Tools). Use only details the person supplied. Ask about news e-mails. If the person declines, set `newsletterOptOut` to true. False or omission records no new choice and keeps any earlier preference.
 
 Put vaccination, special needs and the other facts without a field of their own into `message`, observing the length described in [tool parameters](Tools). Set `language` to the person's language when supported. Include `promoCode` only when the person supplied it. Show a summary including contact details, service, dates, room, dogs, times, message, promotion and newsletter choice as applicable. Get a clear yes before calling `send_inquiry`, and set `confirmedByUser` to true only then. If anything changes after that yes and before the call, show the updated summary and obtain a new yes. Do not correct or extend an inquiry already sent by sending another one; give the person the hotel contact.
 
@@ -87,3 +90,5 @@ Only the hotel confirms:
 - The final price and whether it can accept the requested stay or service.
 - Whether a room with `wholeHouse` true is free on those dates. `fullDays` is the same for every room, so a date missing from it does not mean that the whole house is free.
 - Unanswered questions about the dog's health, behaviour or special needs.
+
+Never test the live `send_inquiry`. Use the [local example server](Connection-and-examples). Report vulnerabilities privately under the [security policy](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/SECURITY.md#english).

@@ -19,7 +19,7 @@ Add a remote server in your MCP client, select Streamable HTTP and set its URL a
 
 ## Try it safely with the example server
 
-The folder [example-server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server) holds a small MCP server that runs on your computer. It asks the live server for rooms, prices and availability, so you see real data. `send_inquiry` is only simulated there: nothing is sent to the hotel and nothing is stored.
+The folder [example-server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server) holds a small MCP server that runs on your computer. Version 1.3.1 forwards all four read-only tools to the live server, including `prepare_inquiry_form`. Use fictional details. It simulates `send_inquiry` locally and sends no inquiry to the hotel.
 
 You need Node.js 20 or newer.
 
@@ -82,3 +82,53 @@ curl --request POST 'https://psihotelchyne.cz/mcp' \
   --data '{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"get_price_quote","arguments":{"from":"2027-02-14","to":"2027-02-16","dogs":1}}}'
 ```
 
+## Prepare a form without sending an inquiry
+
+The following JSON-RPC request uses fictional dog details.
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 4,
+  "method": "tools/call",
+  "params": {
+    "name": "prepare_inquiry_form",
+    "arguments": {
+      "service": "stay",
+      "from": "2027-02-14",
+      "to": "2027-02-16",
+      "variant": "classic",
+      "dogCount": 1,
+      "dogs": [{"name": "Rex", "breed": "mix", "size": "medium", "sex": "male", "bite": "no"}],
+      "language": "en"
+    }
+  }
+}
+```
+
+Give the person `inquiry` unchanged. Explain that `omitted` lists `language` because the URL cannot carry it. Never add contact details to the link. See the [agent guide](Guide-for-AI-agents) before sending any inquiry.
+
+## Sample answers
+
+These are sample answers of 16 December 2026. The server always returns the current values.
+
+**`get_hotel_info`**, rooms:
+
+| Room | Price per 24 hours | Dogs covered | Walks per day | Daily photo |
+| --- | --- | --- | --- | --- |
+| Classic | 550 CZK | 1 | 0 | No |
+| Premium | 650 CZK | 1 | 1 | Yes |
+| Suite | 1,100 CZK | 2 | 0 | No |
+| VIP (the whole house, all-inclusive) | 2,200 CZK | 2 | 2 | Yes |
+
+An extra walk above the number included in the room costs 200 CZK per dog in every room, including VIP.
+
+**`check_availability`**, 14 to 16 February 2027:
+
+> No full or closed day in this range. Occupancy: low. [...] Nothing is reserved.
+
+**`get_price_quote`**, one dog, 14 to 16 February 2027:
+
+> Indicative price for 1 dog(s), 2027-02-14 to 2027-02-16: Classic 1 100 to 2 510 Kč; Premium 1 300 to 2 710 Kč; VIP 4 400 Kč. [...] The price is indicative and nothing is reserved.
+
+The price is a range because the size of the dog and its heat answer were not given.
