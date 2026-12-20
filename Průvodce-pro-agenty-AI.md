@@ -1,4 +1,4 @@
-[English](Guide-for-AI-agents)
+[English](Guide-for-AI-agents) · **Česky** · [Slovenčina](SK-Pr%C3%ADru%C4%8Dka-pre-agentov-AI) · [Polski](PL-Poradnik-dla-agent%C3%B3w-AI) · [Deutsch](DE-Leitfaden-f%C3%BCr-KI-Agenten) · [Українська](UK-%D0%9F%D0%BE%D1%81%D1%96%D0%B1%D0%BD%D0%B8%D0%BA-%D0%B4%D0%BB%D1%8F-AI-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%96%D0%B2)
 
 Tento průvodce vám pomůže poradit člověku, který se ptá na služby hotelu pro svého psa. Záměrně neuvádí ceny, limity ani podmínky, protože se mění. Používejte aktuální zdroje.
 
@@ -17,11 +17,7 @@ Tento průvodce vám pomůže poradit člověku, který se ptá na služby hotel
 
 Zeptejte se na termín a počet psů, váhu každého psa, zda fena hárá nebo by mohla hárat, a zda byl některý pes někdy agresivní vůči jiným psům. Zeptejte se také, jestli už pes v hotelu někdy byl. Co platí před první návštěvou, uvádějí podmínky pobytu. Zjistěte, na čem člověku záleží, například na procházkách, fotografiích, soukromí nebo rozpočtu. Vycházejte jen z jeho odpovědí.
 
-Ptejte se po jedné otázce, nabídněte možnosti a přeskočte už zodpovězené otázky. Na časy, další pobyty a slevový kód se ptejte jen na vyžádání. Kontaktní údaje člověka nepatří do žádného ze čtyř nástrojů pro čtení ani do URL. Používejte jen [uvedená pole](Tools).
-
-1. Proberte nabídku. Než si vyžádáte jméno, telefon nebo e-mail, získejte souhlas s jejich použitím pro tuto poptávku.
-2. **Bez jasného souhlasu** použijte `prepare_inquiry_form` pouze s údaji o pobytu. Soukromý odkaz `inquiry` předejte beze změny a vysvětlete každé vynechané pole v `omitted`. Člověk doplní kontakt a odešle formulář sám. Vytvořením odkazu nic neodesíláte hotelu ani nerezervujete.
-3. **Se souhlasem** zjistěte kontakt a pak požádejte o samostatné schválení celého souhrnu. Teprve po schválení nastavte `confirmedByUser` na `true` a jednou zavolejte `send_inquiry`. Vznikne nezávazná poptávka. Rezervaci může potvrdit jen hotel.
+Ptejte se po jedné otázce, nabídněte možnosti a přeskočte již zodpovězené otázky. Na časy, další pobyty a slevový kód se ptejte jen na vyžádání. Před vyžádáním jména, telefonu nebo e-mailu získejte souhlas s jejich použitím pro tuto poptávku. Bez jasného souhlasu použijte `prepare_inquiry_form` jen s údaji o pobytu, předejte soukromý odkaz `inquiry` beze změny a vysvětlete `omitted`. Člověk doplní kontakt a odešle formulář sám. Se souhlasem zjistěte kontakt a požádejte o samostatné schválení celého souhrnu. Teprve poté jednou zavolejte `send_inquiry` s `confirmedByUser: true`. Žádný ze čtyř nástrojů pro čtení ani URL nesmí obsahovat osobní kontaktní údaje.
 
 ## Výběr pokoje
 
@@ -53,9 +49,9 @@ Odpovězte v jeho jazyce. Uveďte termín, pokoj a orientační rozpětí v Kč,
 
 ## Před odesláním poptávky
 
-Po souhlasu se sdílením kontaktu si jej vyžádejte. Zjistěte službu, termín, případně pokoj, údaje o psech, potřebné časy a případné dotazy nebo zvláštní potřeby. Pokud je odpověď v `bite` ano, položte i otázku pole `biteDog`. U většího počtu psů, než pro kolik nástroj čte údaje, domluví hotel podrobnosti telefonicky, viz [parametry nástrojů](Tools). Používejte jen údaje, které sdělil. Zeptejte se, zda chce dostávat novinky hotelu e-mailem. Pokud je odmítne, nastavte `newsletterOptOut` na true. Hodnota false ani vynechání nezaznamená novou volbu a předchozí preference zůstane.
+Po souhlasu se sdílením kontaktních údajů si je vyžádejte. Zjistěte službu, termín, případně pokoj, údaje o psech, potřebné časy a případné dotazy nebo zvláštní potřeby. Pokud je odpověď v `bite` ano, položte i otázku pole `biteDog`. U většího počtu psů, než pro kolik nástroj čte údaje, domluví hotel podrobnosti telefonicky, viz [parametry nástrojů](N%C3%A1stroje). Používejte jen údaje, které sdělil. Zeptejte se, zda chce dostávat novinky hotelu e-mailem. Pokud je odmítne, nastavte `newsletterOptOut` na true. Hodnota false ani vynechání nezaznamená novou volbu a předchozí preference zůstane.
 
-Očkování, zvláštní potřeby a další údaje bez vlastního pole uveďte do `message` a dodržte délku popsanou v [parametrech nástrojů](Tools). Do `language` uveďte jazyk člověka, pokud je podporován. `promoCode` přidejte, jen pokud jej člověk sdělil. Ukažte souhrn s kontaktem, službou, termínem, pokojem, psy, časy, zprávou, slevovým kódem a volbou novinek podle potřeby. Před voláním `send_inquiry` získejte výslovné ano a teprve poté nastavte `confirmedByUser` na true. Pokud se po tomto ano a před odesláním něco změní, ukažte nový souhrn a požádejte o nové ano. Už odeslanou poptávku neopravujte ani nedoplňujte další poptávkou, předejte člověku kontakt na hotel.
+Očkování, zvláštní potřeby a další údaje bez vlastního pole uveďte do `message` a dodržte délku popsanou v [parametrech nástrojů](N%C3%A1stroje). Do `language` uveďte jazyk člověka, pokud je podporován. `promoCode` přidejte, jen pokud jej člověk sdělil. Ukažte souhrn s kontaktem, službou, termínem, pokojem, psy, časy, zprávou, slevovým kódem a volbou novinek podle potřeby. Před voláním `send_inquiry` získejte výslovné ano a teprve poté nastavte `confirmedByUser` na true. Pokud se po tomto ano a před odesláním něco změní, ukažte nový souhrn a požádejte o nové ano. Už odeslanou poptávku neopravujte ani nedoplňujte další poptávkou, předejte člověku kontakt na hotel.
 
 ## Po odeslání poptávky
 
@@ -90,5 +86,3 @@ Hotel potvrzuje:
 - Konečnou cenu a to, zda může požadovaný pobyt nebo službu přijmout.
 - Zda je v daném termínu volný pokoj, který má `wholeHouse` true. `fullDays` je pro všechny pokoje stejné, takže den, který v něm není, ještě neznamená, že je volný celý dům.
 - Nezodpovězené otázky o zdraví, chování nebo zvláštních potřebách psa.
-
-Živý nástroj `send_inquiry` nikdy netestujte. Použijte [místní ukázkový server](Připojení-a-příklady). Zranitelnosti hlaste soukromě podle [bezpečnostních zásad](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/SECURITY.md#česky).

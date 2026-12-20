@@ -1,10 +1,8 @@
-Changes of the hotel's live MCP server at `https://psihotelchyne.cz/mcp` that an MCP client or an AI assistant can notice. Since 2.13.2, the example server and documentation follow the MCP Registry version. See the release notes in [CHANGELOG.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CHANGELOG.md).
+**English** · [Česky](Zm%C4%9Bny-%C5%BEiv%C3%A9ho-serveru) · [Slovenčina](SK-Zmeny-servera) · [Polski](PL-Zmiany-serwera) · [Deutsch](DE-Server%C3%A4nderungen) · [Українська](UK-%D0%97%D0%BC%D1%96%D0%BD%D0%B8-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B0)
+
+Changes of the hotel's live MCP server at `https://psihotelchyne.cz/mcp` that an MCP client or an AI assistant can notice. Since 2.13.2, the example server and documentation follow the MCP Registry version. See the release notes in [CHANGELOG.md](Release-changelog).
 
 The live server shares its version number with the hotel's website, so numbers missing here are releases without a notable change of the MCP server. The running version is in `serverInfo.version` of the `initialize` answer. Prices and availability change without a new version. Dates are in Czech time.
-
-**[GitHub release and example server 2.13.2](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/releases/tag/v2.13.2)** use the MCP Registry version. See [Tools](Tools) for the five schemas and [examples](Connection-and-examples) for a form request.
-
-**Česky** · [Vydání na GitHubu a ukázkový server 2.13.2](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/releases/tag/v2.13.2) používají stejné číslo jako MCP Registry. Ve verzi 2.13.2 nástroj `prepare_inquiry_form` vynechá z odkazu také slevový kód obsahující `@` nebo alespoň šest číslic a uvede `promoCode` v `omitted`. [Příklady](Připojení-a-příklady) · [Průvodce](Průvodce-pro-agenty-AI)
 
 ## 2.13.2 (2026-12-19)
 

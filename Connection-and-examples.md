@@ -1,3 +1,5 @@
+**English** · [Česky](P%C5%99ipojen%C3%AD-a-p%C5%99%C3%ADklady) · [Slovenčina](SK-Pripojenie-a-pr%C3%ADklady) · [Polski](PL-Po%C5%82%C4%85czenie-i-przyk%C5%82ady) · [Deutsch](DE-Verbindung-und-Beispiele) · [Українська](UK-%D0%9F%D1%96%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%BD%D1%8F-%D1%82%D0%B0-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B8)
+
 ## Endpoint and transport
 
 - Website: [psihotelchyne.cz](https://psihotelchyne.cz)
@@ -19,7 +21,7 @@ Add a remote server in your MCP client, select Streamable HTTP and set its URL a
 
 ## Try it safely with the example server
 
-The folder [example-server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server) holds a small MCP server that runs on your computer. It forwards all four read-only tools to the live server, including `prepare_inquiry_form`. Use fictional details. It simulates `send_inquiry` locally and sends no inquiry to the hotel.
+The folder [example-server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server) holds a small MCP server that runs on your computer. It asks the live server for rooms, prices and availability, so you see real data. `send_inquiry` is only simulated there: nothing is sent to the hotel and nothing is stored.
 
 You need Node.js 20 or newer.
 
@@ -82,9 +84,10 @@ curl --request POST 'https://psihotelchyne.cz/mcp' \
   --data '{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"get_price_quote","arguments":{"from":"2027-02-14","to":"2027-02-16","dogs":1}}}'
 ```
 
-## Prepare a form without sending an inquiry
 
-The following JSON-RPC request uses fictional dog details.
+### Prepare a form without sending an inquiry
+
+This example uses fictional stay details. Give the person the returned `inquiry` link unchanged and explain `omitted`. The link reserves nothing.
 
 ```json
 {
@@ -99,16 +102,22 @@ The following JSON-RPC request uses fictional dog details.
       "to": "2027-02-16",
       "variant": "classic",
       "dogCount": 1,
-      "dogs": [{"name": "Rex", "breed": "mix", "size": "medium", "sex": "male", "bite": "no"}],
+      "dogs": [
+        {
+          "name": "Rex",
+          "breed": "mix",
+          "size": "medium",
+          "sex": "male",
+          "bite": "no"
+        }
+      ],
       "language": "en"
     }
   }
 }
 ```
 
-Give the person `inquiry` unchanged. Explain that `omitted` lists `language` because the URL cannot carry it. Never add contact details to the link. See the [agent guide](Guide-for-AI-agents) before sending any inquiry.
-
-## Sample answers
+## What the answers look like
 
 These are sample answers of 16 December 2026. The server always returns the current values.
 

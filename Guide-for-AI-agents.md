@@ -1,4 +1,4 @@
-[Česky](Pr%C5%AFvodce-pro-agenty-AI)
+**English** · [Česky](Pr%C5%AFvodce-pro-agenty-AI) · [Slovenčina](SK-Pr%C3%ADru%C4%8Dka-pre-agentov-AI) · [Polski](PL-Poradnik-dla-agent%C3%B3w-AI) · [Deutsch](DE-Leitfaden-f%C3%BCr-KI-Agenten) · [Українська](UK-%D0%9F%D0%BE%D1%81%D1%96%D0%B1%D0%BD%D0%B8%D0%BA-%D0%B4%D0%BB%D1%8F-AI-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%96%D0%B2)
 
 This guide helps you advise a person who has asked about the hotel's services for their dog. It deliberately gives no prices, limits or conditions because they change. Use current sources.
 
@@ -17,11 +17,7 @@ This guide helps you advise a person who has asked about the hotel's services fo
 
 Ask for the dates and number of dogs, each dog's weight, whether a female dog is or may come in heat, and whether any dog has ever been aggressive to other dogs. Ask too whether the dog has already been to the hotel; the terms of stay say what applies before a first visit. Ask what matters to the person, such as walks, photos, privacy or budget. Use only their answers.
 
-Ask one question at a time, offer choices and skip answers already given. Ask about times, extra stays or a promo code only on request. Keep personal contact details out of all four read-only tools and URLs. Use only the fields in [Tools](Tools).
-
-1. Discuss the quote. Before asking for a name, phone number or email address, ask for consent to use them for this inquiry.
-2. **No clear consent:** Use `prepare_inquiry_form` with stay details only. Share the private `inquiry` link unchanged and explain each field in `omitted`. The person adds their own contact details and submits the form. Creating the link sends no inquiry and reserves nothing.
-3. **With consent:** Collect the contact details, then ask for separate approval of the complete summary. Only after approval, set `confirmedByUser` to `true` and call `send_inquiry` once. This sends a non-binding inquiry. Only the hotel can confirm a booking.
+Ask one question at a time, offer choices and skip answers already given. Ask about times, additional stays and a promo code only on request. Before requesting a name, phone number or e-mail address, obtain consent to use them for this inquiry. Without clear consent, use `prepare_inquiry_form` with stay details only, share its private `inquiry` link unchanged and explain `omitted`. The person supplies their contact details and submits the form. With consent, collect the contact details and obtain separate approval of the completed summary before calling `send_inquiry` once with `confirmedByUser: true`. All four read-only tools and URLs must remain free of personal contact details.
 
 ## Choosing a room
 
@@ -90,5 +86,3 @@ Only the hotel confirms:
 - The final price and whether it can accept the requested stay or service.
 - Whether a room with `wholeHouse` true is free on those dates. `fullDays` is the same for every room, so a date missing from it does not mean that the whole house is free.
 - Unanswered questions about the dog's health, behaviour or special needs.
-
-Never test the live `send_inquiry`. Use the [local example server](Connection-and-examples). Report vulnerabilities privately under the [security policy](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/SECURITY.md#english).

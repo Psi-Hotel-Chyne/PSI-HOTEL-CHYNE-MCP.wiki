@@ -1,19 +1,30 @@
+**English** · [Česky](%C3%9Avod) · [Slovenčina](SK-%C3%9Avod) · [Polski](PL-Strona-g%C5%82%C3%B3wna) · [Deutsch](DE-Startseite) · [Українська](UK-%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%B0)
+
 # Psí hotel Chýně MCP server
+
+[AGPL-3.0](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/LICENSE)
 
 [![MCP Observatory risk grade](https://mcpobservatory.com/servers/github:Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/badge/risk-square.svg)](https://mcpobservatory.com/servers/github:Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/security)
 [![Better Stack Badge](https://incidents.betterstack.com/status-badges/v1/monitor/37bc9.svg)](https://incidents.betterstack.com/?utm_source=status_badge)
 [![MCP Observatory: known vulnerabilities](https://mcpobservatory.com/servers/github:Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/badge/vulns-square.svg)](https://mcpobservatory.com/servers/github:Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/security)
+
 [![MCP Registry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fregistry.modelcontextprotocol.io%2Fv0.1%2Fservers%2Fcz.psihotelchyne%252Fdog-hotel%2Fversions%2Flatest&query=%24.server.version&label=MCP+Registry&color=2ea44f&prefix=v)](https://registry.modelcontextprotocol.io/v0.1/servers/cz.psihotelchyne%2Fdog-hotel/versions/latest)
 [![Toolpulse](https://toolpulse.avanciq.com/badge/cz-psihotelchyne-dog-hotel-7b9efa.svg)](https://toolpulse.avanciq.com/s/cz-psihotelchyne-dog-hotel-7b9efa/)
 [![Toolpulse seal](https://toolpulse.avanciq.com/seal/cz-psihotelchyne-dog-hotel-7b9efa.svg)](https://toolpulse.avanciq.com/api/seal/cz-psihotelchyne-dog-hotel-7b9efa)
 
-Psí hotel Chýně is a dog hotel in Chýně near Prague, Czech Republic. Its public Model Context Protocol (MCP) server provides hotel information, checks availability, estimates prices, prepares a form link and sends non-binding inquiries.
 
-## Connection
 
+
+Psí hotel Chýně is a dog hotel in Chýně near Prague, Czech Republic. Its public Model Context Protocol (MCP) server provides hotel information, checks availability, estimates prices and sends non-binding inquiries. It also prepares a link to the inquiry form.
+
+## Endpoint and transport
+
+- Website: [psihotelchyne.cz](https://psihotelchyne.cz)
 - MCP endpoint: `https://psihotelchyne.cz/mcp`
-- Transport: MCP Streamable HTTP
+- Transport: MCP Streamable HTTP, using JSON-RPC 2.0 over HTTP POST
 - Access: No authentication or API key is required.
+- Request headers: `Content-Type: application/json` and `Accept: application/json, text/event-stream`
+- Response content type: `application/json`
 
 ## Tools
 
@@ -25,28 +36,35 @@ Psí hotel Chýně is a dog hotel in Chýně near Prague, Czech Republic. Its pu
 | `prepare_inquiry_form` | Prepare an inquiry form | Yes | Builds a link to the hotel form from stay details only. |
 | `send_inquiry` | Send a non-binding inquiry | No | Sends a non-binding inquiry to the hotel for the person you act for. |
 
-**Do not call `send_inquiry` to test. It sends a real inquiry to the hotel.** To try it, use the [example server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server), which only simulates the sending.
+Use `get_hotel_info` for current prices.
 
-Ask one question at a time, offer choices and skip answers already given. Ask about times, extra stays or a promo code only on request. Keep personal contact details out of all four read-only tools and URLs. Use only the fields in [Tools](Tools).
-
-1. Discuss the quote. Before asking for a name, phone number or email address, ask for consent to use them for this inquiry.
-2. **No clear consent:** Use `prepare_inquiry_form` with stay details only. Share the private `inquiry` link unchanged and explain each field in `omitted`. The person adds their own contact details and submits the form. Creating the link sends no inquiry and reserves nothing.
-3. **With consent:** Collect the contact details, then ask for separate approval of the complete summary. Only after approval, set `confirmedByUser` to `true` and call `send_inquiry` once. This sends a non-binding inquiry. Only the hotel can confirm a booking.
+**Do not call `send_inquiry` to test. It sends a real inquiry to the hotel.**
 
 An inquiry contains personal data, and how the hotel handles it is described in the [privacy policy](https://psihotelchyne.cz/en/soukromi).
 
-Report vulnerabilities privately under the [security policy](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/SECURITY.md#english).
+Privacy: the `check_availability`, `get_price_quote` and `prepare_inquiry_form` tools accept only stay parameters (service, room, dates, number of dogs and the answers about each dog; `prepare_inquiry_form` also the dog's name and breed, handover times and a promo code); the server refuses any other parameter. The inquiry form link these tools return contains only this information and leaves the form's contact fields empty. Only the `send_inquiry` tool accepts a name, phone number and e-mail address. The server's instructions require the assistant to obtain the user's consent before requesting them. If the user does not consent, the assistant does not request contact details and provides the form link instead, where the user enters them personally.
 
-## Versions
+## Rules for AI agents
 
-[GitHub release and example server 2.13.2](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/releases/tag/v2.13.2) · [Latest documented MCP change 2.13.2](Live-server-changelog). Check `serverInfo.version` in the `initialize` response for the running version.
+- Use the server only when a person asks you to look into the hotel's services for their dog or to ask the hotel for one of those services.
+- Show the person a summary of the inquiry and get a clear yes before calling `send_inquiry`. Set `confirmedByUser` to `true` only after that approval.
+- Ask one question at a time, offer choices and skip answers already given. Ask about times, additional stays and a promo code only on request. Before requesting a name, phone number or e-mail address, obtain consent to use them for this inquiry. Without clear consent, use `prepare_inquiry_form` with stay details only, share its private `inquiry` link unchanged and explain `omitted`. The person supplies their contact details and submits the form. With consent, collect the contact details and obtain separate approval of the completed summary before calling `send_inquiry` once with `confirmedByUser: true`. All four read-only tools and URLs must remain free of personal contact details.
+- Use only facts the person gives you about the dog, including temperament, biting, heat and vaccination. `send_inquiry` has no field for vaccination; put it in `message`. Fill a field only with what the person told you.
+- Ask whether the person wants the hotel's news e-mails. Set `newsletterOptOut` to `true` if they decline.
+- Send the inquiry once. After a validation refusal, show the corrected summary and get fresh approval. At a rate limit, stop. If the outcome is unclear, give the person the hotel contact and do not resend automatically.
+- Present price ranges as estimates. The hotel confirms the final price.
+- Availability checks, quotes, prepared form links and inquiries reserve nothing. The inquiry is non-binding, and the hotel answers by phone or e-mail.
 
-## Pages
+For a step-by-step conversation, see the [guide for AI agents](Guide-for-AI-agents).
 
-- [Connection and examples](Connection-and-examples)
+## Reference
+
+- [Security](Security)
 
 - [Guide for AI agents](Guide-for-AI-agents)
 - [Tool parameters and responses](Tools)
+- [GitHub release and example server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/releases/latest). Starting with 2.13.2, GitHub releases use the MCP Registry version.
 - [Changes of the live server by version](Live-server-changelog)
-- [README, example server and licence on GitHub](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP)
-- [Česky](%C3%9Avod)
+- [OpenAPI document of the same services as a REST API](https://psihotelchyne.cz/api/ai/openapi.json)
+- [This documentation in the wiki](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/wiki/Home)
+- [MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/cz.psihotelchyne%2Fdog-hotel/versions/latest) (`cz.psihotelchyne/dog-hotel`)

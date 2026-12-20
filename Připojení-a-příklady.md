@@ -1,3 +1,5 @@
+[English](Connection-and-examples) · **Česky** · [Slovenčina](SK-Pripojenie-a-pr%C3%ADklady) · [Polski](PL-Po%C5%82%C4%85czenie-i-przyk%C5%82ady) · [Deutsch](DE-Verbindung-und-Beispiele) · [Українська](UK-%D0%9F%D1%96%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%BD%D1%8F-%D1%82%D0%B0-%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%B8)
+
 ## Adresa a způsob připojení
 
 - Web hotelu: [psihotelchyne.cz](https://psihotelchyne.cz)
@@ -19,7 +21,7 @@ V klientovi MCP přidejte vzdálený server, vyberte Streamable HTTP a zadejte a
 
 ## Bezpečné vyzkoušení: ukázkový server
 
-Ve složce [example-server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server) je malý MCP server, který běží na vašem počítači. Předává živému serveru požadavky všech čtyř nástrojů pro čtení včetně `prepare_inquiry_form`. Používejte smyšlené údaje. Volání `send_inquiry` simuluje místně a hotelu žádnou poptávku neodešle.
+Ve složce [example-server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server) je malý MCP server, který běží na vašem počítači. Na pokoje, ceny a obsazenost se ptá živého serveru, takže uvidíte skutečné údaje. `send_inquiry` v něm odeslání jen předstírá: hotelu se nic neodešle a nic se neuloží.
 
 Potřebujete Node.js 20 nebo novější.
 
@@ -82,9 +84,10 @@ curl --request POST 'https://psihotelchyne.cz/mcp' \
   --data '{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"get_price_quote","arguments":{"from":"2027-02-14","to":"2027-02-16","dogs":1}}}'
 ```
 
-## Příprava formuláře bez odeslání poptávky
 
-Tento požadavek JSON-RPC používá smyšlené údaje o psovi.
+### Příprava formuláře bez odeslání poptávky
+
+Příklad používá smyšlené údaje o pobytu. Předejte odkaz `inquiry` beze změny a vysvětlete `omitted`. Odkaz nic nerezervuje.
 
 ```json
 {
@@ -99,16 +102,22 @@ Tento požadavek JSON-RPC používá smyšlené údaje o psovi.
       "to": "2027-02-16",
       "variant": "classic",
       "dogCount": 1,
-      "dogs": [{"name": "Rex", "breed": "mix", "size": "medium", "sex": "male", "bite": "no"}],
+      "dogs": [
+        {
+          "name": "Rex",
+          "breed": "mix",
+          "size": "medium",
+          "sex": "male",
+          "bite": "no"
+        }
+      ],
       "language": "cs"
     }
   }
 }
 ```
 
-Předejte odkaz `inquiry` beze změny. Vysvětlete, že `omitted` obsahuje `language`, protože odkaz nepřenáší jazyk. Do odkazu nikdy nedoplňujte kontaktní údaje. Před odesláním poptávky si přečtěte [průvodce pro agenty](Průvodce-pro-agenty-AI).
-
-## Ukázky odpovědí
+## Jak vypadají odpovědi
 
 Ukázky odpovědí z 16. prosince 2026. Server vrací vždy aktuální údaje.
 

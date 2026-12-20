@@ -1,12 +1,12 @@
-[English guide](Guide-for-AI-agents) · [Český průvodce](Průvodce-pro-agenty-AI) · [Examples](Connection-and-examples) · [Příklady](Připojení-a-příklady)
-
-The first four tools are read-only. Only `send_inquiry` sends a real inquiry. Never test it on the live server. Use the [example server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server) for simulations.
+**English** · [Česky](N%C3%A1stroje) · [Slovenčina](SK-N%C3%A1stroje) · [Polski](PL-Narz%C4%99dzia) · [Deutsch](DE-Werkzeuge) · [Українська](UK-%D0%86%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8)
 
 The meaning columns reproduce descriptions from the schemas where provided.
 
 `check_availability`, `get_price_quote` and `prepare_inquiry_form` refuse unknown parameters by name without returning their values. Keep personal details out of these tools and all links.
 
 Before requesting a name, phone number or e-mail address, ask for consent to use them for this inquiry. Without a clear yes, give the person the link from `prepare_inquiry_form` so they can enter their own contact details. With consent, ask for approval of the completed summary separately before calling `send_inquiry`. The server cannot check whether consent was requested. `confirmedByUser` only signals approval of the inquiry.
+
+In the field `notOffered`, `term` is the position of a requested date range in a question covering several date ranges, with 1 for the first range.
 
 ## `get_hotel_info`
 
