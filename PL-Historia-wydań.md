@@ -8,6 +8,10 @@
 
 Od wersji 2.13.2 wydania na GitHubie, dokumentacja i serwer przykładowy używają wersji opublikowanej w [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/cz.psihotelchyne%2Fdog-hotel/versions/latest). Wcześniejsze wydania miały niezależną numerację. Zmiany w hostowanych narzędziach opisuje [dziennik zmian działającego serwera](PL-Zmiany-serwera).
 
+## 2.14.0 (2026-12-22)
+
+- Serwer przykładowy odrzuca `dogCount` inne niż od 0 do 4 lub `more`, zanim cokolwiek wyśle, tak jak działający serwer.
+
 ## 2.13.2 (2026-12-20)
 
 - GitHub używa teraz wersji z MCP Registry. Skok z 1.3.1 do 2.13.2 zmienia wyłącznie numerację wydań. Wszystkie pięć schematów narzędzi i symulacja zapytania pozostają bez zmian.
@@ -64,7 +68,7 @@ W tej wersji nie naprawiono żadnej znanej luki.
 
 ## 1.0.5 (2026-12-16)
 
-- Zmiany są proponowane przez zgłoszenia, ponieważ pull requesty są wyłączone w tym repozytorium. Zob. [CONTRIBUTING.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CONTRIBUTING.md).
+- Zmiany są proponowane przez zgłoszenia, ponieważ pull requesty są wyłączone w tym repozytorium. Zob. [CONTRIBUTING.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/CONTRIBUTING.md).
 - Usunięto konfigurację Dependabota.
 
 W tej wersji nie naprawiono żadnej znanej luki.

@@ -71,15 +71,15 @@ Postup rozhovoru najdete v [průvodci pro agenty AI](Pr%C5%AFvodce-pro-agenty-AI
 ## Zpětná vazba a příspěvky
 
 - [Nahlásit chybu, navrhnout změnu nebo položit dotaz](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/issues/new/choose). Hlášení jsou veřejná. Údaje z poptávek vynechte.
-- [Nahlásit překážku v přístupnosti](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/ACCESSIBILITY.md#česky) nebo [soukromě oznámit zranitelnost](Bezpe%C4%8Dnost).
-- [Jak přispět](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CONTRIBUTING.md#česky) popisuje, jak poslat opravu přes issue a kdo může otevřít pull request.
-- [Kodex chování](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CODE_OF_CONDUCT.md#česky) a [přehled změn](Historie-vyd%C3%A1n%C3%AD).
+- [Nahlásit překážku v přístupnosti](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/ACCESSIBILITY.md#česky) nebo [soukromě oznámit zranitelnost](Bezpe%C4%8Dnost).
+- [Jak přispět](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/CONTRIBUTING.md#česky) popisuje, jak poslat opravu přes issue a kdo může otevřít pull request.
+- [Kodex chování](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/CODE_OF_CONDUCT.md#česky) a [přehled změn](Historie-vyd%C3%A1n%C3%AD).
 
 ## Licence
 
-[České vysvětlení licence a podmínek používání](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/NOTICE.md#česky). Úplné znění licence je v angličtině v [LICENSE](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/LICENSE).
+[České vysvětlení licence a podmínek používání](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/NOTICE.md#česky). Úplné znění licence je v angličtině v [LICENSE](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/LICENSE).
 
-Copyright © 2026 Psí hotel Chýně. Pod licencí GNU Affero General Public License, pouze verze 3, viz [LICENSE](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/LICENSE): kdo sdílí kopii, i upravenou, dá jejím příjemcům zdrojový kód pod stejnou licencí. Kdo dá upravenou verzi druhým k používání přes síť, nabídne zdrojový kód těmto uživatelům. Na název, logo a fotky hotelu se licence nevztahuje. Dodatečné podmínky, podmínky používání živého serveru a omezení odpovědnosti jsou v [NOTICE.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/NOTICE.md).
+Copyright © 2026 Psí hotel Chýně. Pod licencí GNU Affero General Public License, pouze verze 3, viz [LICENSE](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/LICENSE): kdo sdílí kopii, i upravenou, dá jejím příjemcům zdrojový kód pod stejnou licencí. Kdo dá upravenou verzi druhým k používání přes síť, nabídne zdrojový kód těmto uživatelům. Na název, logo a fotky hotelu se licence nevztahuje. Dodatečné podmínky, podmínky používání živého serveru a omezení odpovědnosti jsou v [NOTICE.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/NOTICE.md).
 
 Vyrobeno: Clamier.
 Pomocí nástrojů: Claude, Codex a Google a mého mozku.

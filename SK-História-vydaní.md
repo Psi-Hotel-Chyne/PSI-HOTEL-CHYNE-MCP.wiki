@@ -8,6 +8,10 @@
 
 Od verzie 2.13.2 vydania na GitHube, dokumentácia a ukážkový server používajú verziu zverejnenú v [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/cz.psihotelchyne%2Fdog-hotel/versions/latest). Skoršie vydania používali nezávislé číslovanie. Zmeny hostovaných nástrojov nájdete v [zozname zmien ostrého servera](SK-Zmeny-servera).
 
+## 2.14.0 (2026-12-22)
+
+- Ukážkový server odmietne `dogCount` iné ako 0 až 4 alebo `more` skôr, než čokoľvek odošle, rovnako ako ostrý server.
+
 ## 2.13.2 (2026-12-20)
 
 - GitHub teraz používa verziu z MCP Registry. Skok z 1.3.1 na 2.13.2 mení iba číslovanie vydaní. Všetkých päť schém nástrojov a simulácia dopytu zostávajú nezmenené.
@@ -64,7 +68,7 @@ V tejto verzii nebola opravená žiadna známa zraniteľnosť.
 
 ## 1.0.5 (2026-12-16)
 
-- Zmeny sa navrhujú cez problémy, pretože pull requesty sú v tomto repozitári vypnuté. Pozri [CONTRIBUTING.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CONTRIBUTING.md).
+- Zmeny sa navrhujú cez problémy, pretože pull requesty sú v tomto repozitári vypnuté. Pozri [CONTRIBUTING.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/CONTRIBUTING.md).
 - Konfigurácia Dependabotu bola odstránená.
 
 V tejto verzii nebola opravená žiadna známa zraniteľnosť.

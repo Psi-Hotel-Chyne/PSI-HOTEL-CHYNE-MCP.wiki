@@ -72,13 +72,13 @@ Opis rozmowy krok po kroku znajduje się w [przewodniku dla agentów AI](PL-Pora
 ## Opinie i wkład
 
 - [Proszę zgłosić błąd, zaproponować zmianę lub zadać pytanie](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/issues/new/choose). Zgłoszenia są publiczne. Nie należy umieszczać w nich szczegółów zapytania.
-- [Proszę zgłosić barierę dostępności](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/ACCESSIBILITY.md) lub [poufnie zgłosić lukę](PL-Bezpiecze%C5%84stwo).
-- [Jak współtworzyć projekt](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CONTRIBUTING.md) wyjaśnia, jak przesłać poprawkę przez zgłoszenie i kto może otworzyć pull request.
-- [Kodeks postępowania](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CODE_OF_CONDUCT.md) i [dziennik zmian](PL-Historia-wyda%C5%84).
+- [Proszę zgłosić barierę dostępności](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/ACCESSIBILITY.md) lub [poufnie zgłosić lukę](PL-Bezpiecze%C5%84stwo).
+- [Jak współtworzyć projekt](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/CONTRIBUTING.md) wyjaśnia, jak przesłać poprawkę przez zgłoszenie i kto może otworzyć pull request.
+- [Kodeks postępowania](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/CODE_OF_CONDUCT.md) i [dziennik zmian](PL-Historia-wyda%C5%84).
 
 ## Licencja
 
-Copyright © 2026 Psí hotel Chýně. Utwór jest udostępniany na licencji GNU Affero General Public License, wyłącznie w wersji 3, zob. [LICENSE](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/LICENSE): każdy, kto rozpowszechnia kopię, zmienioną lub nie, przekazuje jej odbiorcom kod źródłowy na tej samej licencji. Każdy, kto pozwala innym korzystać ze zmienionej wersji przez sieć, udostępnia tym użytkownikom kod źródłowy. Nazwa, logo i zdjęcia hotelu nie są objęte licencją. Dodatkowe warunki, warunki korzystania z działającego serwera i ograniczenia odpowiedzialności znajdują się w [NOTICE.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/NOTICE.md).
+Copyright © 2026 Psí hotel Chýně. Utwór jest udostępniany na licencji GNU Affero General Public License, wyłącznie w wersji 3, zob. [LICENSE](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/LICENSE): każdy, kto rozpowszechnia kopię, zmienioną lub nie, przekazuje jej odbiorcom kod źródłowy na tej samej licencji. Każdy, kto pozwala innym korzystać ze zmienionej wersji przez sieć, udostępnia tym użytkownikom kod źródłowy. Nazwa, logo i zdjęcia hotelu nie są objęte licencją. Dodatkowe warunki, warunki korzystania z działającego serwera i ograniczenia odpowiedzialności znajdują się w [NOTICE.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/NOTICE.md).
 
 Wykonane przez Clamier.
 Za pomocą narzędzi: Claude, Codex i Google oraz mój mózg.

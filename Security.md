@@ -17,6 +17,6 @@ Say what is affected, how to repeat it and what it could cause. We answer within
 ### Scope
 
 - The code in [example-server](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server) and the documentation here: the newest version.
-- The live server `https://psihotelchyne.cz/mcp`: report what you noticed during normal use. Load tests, automated scans and false inquiries are not allowed, see [NOTICE.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/NOTICE.md).
+- The live server `https://psihotelchyne.cz/mcp`: report what you noticed during normal use. Load tests, automated scans and false inquiries are not allowed, see [NOTICE.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/NOTICE.md).
 
 Please do not publish the problem before it is fixed.

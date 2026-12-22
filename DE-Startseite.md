@@ -72,13 +72,13 @@ Einen schrittweisen Gesprächsablauf finden Sie im [Leitfaden für KI-Agenten](D
 ## Feedback und Beiträge
 
 - [Einen Fehler melden, eine Änderung vorschlagen oder eine Frage stellen](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/issues/new/choose). Issues sind öffentlich. Lassen Sie Anfragedetails weg.
-- [Eine Barriere bei der Barrierefreiheit melden](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/ACCESSIBILITY.md) oder [eine Sicherheitslücke vertraulich offenlegen](DE-Sicherheit).
-- [Wie man beiträgt](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CONTRIBUTING.md) erklärt, wie man einen Patch über ein Issue einreicht und wer einen Pull-Request öffnen kann.
-- [Verhaltenskodex](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CODE_OF_CONDUCT.md) und [Änderungsprotokoll](DE-Versionshistorie).
+- [Eine Barriere bei der Barrierefreiheit melden](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/ACCESSIBILITY.md) oder [eine Sicherheitslücke vertraulich offenlegen](DE-Sicherheit).
+- [Wie man beiträgt](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/CONTRIBUTING.md) erklärt, wie man einen Patch über ein Issue einreicht und wer einen Pull-Request öffnen kann.
+- [Verhaltenskodex](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/CODE_OF_CONDUCT.md) und [Änderungsprotokoll](DE-Versionshistorie).
 
 ## Lizenz
 
-Copyright © 2026 Psí hotel Chýně. Lizenziert unter der GNU Affero General Public License, ausschließlich Version 3, siehe [LICENSE](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/LICENSE): Wer eine Kopie weitergibt, verändert oder nicht, gibt den Empfängern den Quellcode unter derselben Lizenz. Wer andere eine veränderte Version über ein Netzwerk nutzen lässt, bietet diesen Nutzern den Quellcode an. Name, Logo und Fotos des Hotels sind nicht lizenziert. Zusätzliche Bedingungen, die Bedingungen für die Nutzung des Live-Servers und die Haftungsgrenzen stehen in [NOTICE.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/NOTICE.md).
+Copyright © 2026 Psí hotel Chýně. Lizenziert unter der GNU Affero General Public License, ausschließlich Version 3, siehe [LICENSE](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/LICENSE): Wer eine Kopie weitergibt, verändert oder nicht, gibt den Empfängern den Quellcode unter derselben Lizenz. Wer andere eine veränderte Version über ein Netzwerk nutzen lässt, bietet diesen Nutzern den Quellcode an. Name, Logo und Fotos des Hotels sind nicht lizenziert. Zusätzliche Bedingungen, die Bedingungen für die Nutzung des Live-Servers und die Haftungsgrenzen stehen in [NOTICE.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/NOTICE.md).
 
 Erstellt von Clamier.
 Mit Werkzeugen: Claude, Codex und Google sowie mein Gehirn.

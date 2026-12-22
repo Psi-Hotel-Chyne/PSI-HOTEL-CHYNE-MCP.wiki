@@ -10,4 +10,4 @@ Melden Sie eine Schwachstelle vertraulich über das private Meldeformular von Gi
 - [Private Meldung](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/security/advisories/new)
 - [Kontakt zum Hotel](https://psihotelchyne.cz)
 - [Beispielserver](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/tree/main/example-server)
-- [Nutzungsbedingungen](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/NOTICE.md#english)
+- [Nutzungsbedingungen](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/NOTICE.md#english)

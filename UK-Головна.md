@@ -72,13 +72,13 @@ Psí hotel Chýně є готелем для собак у Chýně поблизу
 ## Зворотний зв'язок і внесок
 
 - [Повідомити про помилку, запропонувати зміну або поставити запитання](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/issues/new/choose). Звернення (issues) є публічними. Не вказуйте в них деталей запитів.
-- [Повідомити про бар'єр доступності](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/ACCESSIBILITY.md) або [конфіденційно повідомити про вразливість](UK-%D0%91%D0%B5%D0%B7%D0%BF%D0%B5%D0%BA%D0%B0).
-- [Як зробити внесок](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CONTRIBUTING.md) пояснює, як подати патч через звернення (issue) і хто може відкрити pull request.
-- [Кодекс поведінки](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/CODE_OF_CONDUCT.md) та [журнал змін](UK-%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F-%D0%B2%D0%B8%D0%BF%D1%83%D1%81%D0%BA%D1%96%D0%B2).
+- [Повідомити про бар'єр доступності](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/ACCESSIBILITY.md) або [конфіденційно повідомити про вразливість](UK-%D0%91%D0%B5%D0%B7%D0%BF%D0%B5%D0%BA%D0%B0).
+- [Як зробити внесок](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/CONTRIBUTING.md) пояснює, як подати патч через звернення (issue) і хто може відкрити pull request.
+- [Кодекс поведінки](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/CODE_OF_CONDUCT.md) та [журнал змін](UK-%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F-%D0%B2%D0%B8%D0%BF%D1%83%D1%81%D0%BA%D1%96%D0%B2).
 
 ## Ліцензія
 
-Copyright © 2026 Psí hotel Chýně. Ліцензовано за GNU Affero General Public License, лише версія 3, див. [LICENSE](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/LICENSE): кожен, хто поширює копію, змінену чи незмінену, надає її одержувачам вихідний код за тією самою ліцензією. Кожен, хто надає іншим можливість користуватися зміненою версією через мережу, пропонує цим користувачам вихідний код. Назва, логотип і фотографії готелю не ліцензуються. Додаткові умови, умови використання робочого сервера та обмеження відповідальності наведено в [NOTICE.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/NOTICE.md).
+Copyright © 2026 Psí hotel Chýně. Ліцензовано за GNU Affero General Public License, лише версія 3, див. [LICENSE](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/LICENSE): кожен, хто поширює копію, змінену чи незмінену, надає її одержувачам вихідний код за тією самою ліцензією. Кожен, хто надає іншим можливість користуватися зміненою версією через мережу, пропонує цим користувачам вихідний код. Назва, логотип і фотографії готелю не ліцензуються. Додаткові умови, умови використання робочого сервера та обмеження відповідальності наведено в [NOTICE.md](https://github.com/Psi-Hotel-Chyne/PSI-HOTEL-CHYNE-MCP/blob/main/docs/NOTICE.md).
 
 Створив Clamier.
 За допомогою інструментів: Claude, Codex, Google і власного розуму.
