@@ -10,6 +10,20 @@
 
 Der Live-Server teilt seine Versionsnummer mit der Website des Hotels; hier fehlende Nummern sind daher Releases ohne bemerkenswerte Änderung des MCP-Servers. Die laufende Version steht in `serverInfo.version` der `initialize`-Antwort. Preise und Verfügbarkeit ändern sich ohne neue Version. Datumsangaben beziehen sich auf tschechische Zeit.
 
+## 2.22.0 (2026-12-25)
+
+- Für Anfragen, die seit dieser Version gesendet werden, gilt Preisliste 6. Neue Zimmerschlüssel `deluxe` und `suite_premium`; `suite` heißt jetzt Suite Classic. Jedes Feld `variant` akzeptiert sie.
+- `get_hotel_info` liefert zusätzlich `lengthDiscounts` (Rabatt für längere Aufenthalte), `bathCzkPerStay` in `dogSizes` sowie `bathFromDays`, `lengthDiscount` und `takesPromo` in `rooms`.
+- `get_price_quote` liefert zusätzlich `lengthDiscountPercent`, `lengthDiscountCzk` und `bathIncluded`. Der Rabatt ist von `czk` und `czkMax` bereits abgezogen; ein bezahltes Bad ist im Angebot nicht enthalten.
+- `send_inquiry` und `prepare_inquiry_form` nehmen für jeden Hund eine optionale Antwort `bath` an.
+- `surchargeCzkPerDogPerDay` beträgt 50 für einen Hund der Größe `medium` (vorher 100), 100 für einen Hund der Größe `large` (vorher 150) und 150 für einen Hund der Größe `giant` (vorher 200).
+
+## 2.21.0 (2026-12-25)
+
+- `get_price_quote` liefert in `deposit.percent` den Wert 10, vorher 30. Wann eine Anzahlung verlangt wird und wann sie fällig ist, bleibt gleich. Eine späte Stornierung oder ein Nichterscheinen kostet jetzt die normale Stornogebühr, und eine gezahlte Anzahlung wird darauf angerechnet; die ganze Regel steht in `deposit.rule`.
+- `surchargeCzkPerDogPerDay` in `get_hotel_info` beträgt 150 für einen Hund der Größe `large` (vorher 200) und 200 für einen Hund der Größe `giant` (vorher 400). Die Preisspannen von `get_price_quote` richten sich danach.
+- Beides gilt für Anfragen, die seit dem 25. Dezember 2026 gesendet werden. Die Werkzeugschemas sind unverändert.
+
 ## 2.14.0 (2026-12-22)
 
 - `dogCount` von `send_inquiry` und `prepare_inquiry_form` akzeptiert nur 0 bis 4 oder `more`, und `message` von `send_inquiry` höchstens 2000 Zeichen. Die Eingabeschemas nennen jetzt die Grenzen, die das Formular des Hotels schon immer hatte; ein Wert außerhalb wird als `bad_value` abgelehnt.

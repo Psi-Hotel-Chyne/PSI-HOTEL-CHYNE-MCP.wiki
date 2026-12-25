@@ -10,6 +10,20 @@ Zmeny ostrého MCP servera hotela na adrese `https://psihotelchyne.cz/mcp`, ktor
 
 Ostrý server zdieľa svoje číslo verzie s webovou stránkou hotela, takže čísla, ktoré tu chýbajú, sú vydania bez výraznej zmeny MCP servera. Bežiaca verzia je v `serverInfo.version` odpovede `initialize`. Ceny a dostupnosť sa menia bez novej verzie. Dátumy sú v českom čase.
 
+## 2.22.0 (2026-12-25)
+
+- Pre dopyty odoslané od tohto vydania platí cenník 6. Nové kľúče izieb `deluxe` a `suite_premium`; `suite` sa teraz volá Suite Classic. Prijíma ich každé pole `variant`.
+- `get_hotel_info` po novom vracia `lengthDiscounts` (zľava za dlhší pobyt), `bathCzkPerStay` v `dogSizes` a `bathFromDays`, `lengthDiscount` a `takesPromo` v `rooms`.
+- `get_price_quote` po novom vracia `lengthDiscountPercent`, `lengthDiscountCzk` a `bathIncluded`. Zľava je z `czk` aj `czkMax` už odpočítaná; platený kúpeľ vo výpočte nie je.
+- `send_inquiry` a `prepare_inquiry_form` prijímajú pri každom psovi nepovinnú odpoveď `bath`.
+- `surchargeCzkPerDogPerDay` je 50 pri psovi veľkosti `medium` (predtým 100), 100 pri psovi veľkosti `large` (predtým 150) a 150 pri psovi veľkosti `giant` (predtým 200).
+
+## 2.21.0 (2026-12-25)
+
+- `get_price_quote` vracia v `deposit.percent` hodnotu 10, predtým 30. Kedy sa záloha vyberá a kedy je splatná, sa nemení. Neskoré zrušenie alebo nenastúpenie teraz stojí bežný storno poplatok a zaplatená záloha sa naň započíta; celé pravidlo uvádza `deposit.rule`.
+- `surchargeCzkPerDogPerDay` v `get_hotel_info` je 150 pri psovi veľkosti `large` (predtým 200) a 200 pri psovi veľkosti `giant` (predtým 400). Rozpätie cien v `get_price_quote` tomu zodpovedá.
+- Oboje platí pre dopyty odoslané od 25. decembra 2026. Schémy nástrojov sa nezmenili.
+
 ## 2.14.0 (2026-12-22)
 
 - `dogCount` v `send_inquiry` a `prepare_inquiry_form` prijíma iba 0 až 4 alebo `more` a `message` v `send_inquiry` najviac 2000 znakov. Vstupné schémy teraz uvádzajú limity, ktoré formulár hotela mal vždy, takže hodnota mimo nich je odmietnutá ako `bad_value`.
